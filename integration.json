@@ -1,0 +1,161 @@
+{
+ "meta": {
+  "stage": "integration",
+  "artifact_id": "8f6171630055",
+  "parent": "b7b99e64df",
+  "engine": "insilico",
+  "from": "aggregate",
+  "to": "model",
+  "k": 43,
+  "dp_fields": 3,
+  "seconds": 0.003,
+  "tools_on_path": []
+ },
+ "payload": {
+  "consensus_subtype": "TPM3-NTRK1 fusion",
+  "consensus_confidence": 0.34723,
+  "candidates": {
+   "ALK-S590T": 0.0141,
+   "ROS1-S71I": 0.0139,
+   "BRAF-V600E": 0.2255,
+   "CDKN2A-E293Q": 0.0131,
+   "KEAP1-R166W": 0.0123,
+   "CCDC6-RET fusion": 0.3311,
+   "TPM3-NTRK1 fusion": 0.3516,
+   "ERBB2-amplified": 0.0383
+  },
+  "top_driver": "BRAF",
+  "driver_ranking": [
+   {
+    "gene": "BRAF",
+    "score": 1.0335,
+    "pathway": "RTK/RAS/MAPK"
+   },
+   {
+    "gene": "CDKN2A",
+    "score": 0.78,
+    "pathway": "p53/cell cycle"
+   },
+   {
+    "gene": "ALK",
+    "score": 0.715,
+    "pathway": "RTK/RAS/MAPK"
+   },
+   {
+    "gene": "ROS1",
+    "score": 0.676,
+    "pathway": "RTK/RAS/MAPK"
+   },
+   {
+    "gene": "KEAP1",
+    "score": 0.405,
+    "pathway": "other"
+   }
+  ],
+  "therapy_options": [
+   {
+    "target": "CCDC6-RET",
+    "therapy": "selpercatinib / pralsetinib",
+    "level": "Level 1"
+   },
+   {
+    "target": "TPM3-NTRK1",
+    "therapy": "larotrectinib / entrectinib",
+    "level": "Level 1"
+   },
+   {
+    "target": "BRAF V600E",
+    "therapy": "dabrafenib + trametinib",
+    "level": "Level 1 (NSCLC)"
+   },
+   {
+    "target": "ERBB2 amplification",
+    "therapy": "HER2-directed therapy (e.g. trastuzumab deruxtecan)",
+    "level": "Level 3 (amplification)"
+   },
+   {
+    "target": "CDKN2A E293Q",
+    "therapy": "CDK4/6 inhibitors (investigational)",
+    "level": "Level 4 (investigational)"
+   }
+  ],
+  "n_therapy": 5,
+  "risk_index": 0.16657,
+  "risk_group": "low",
+  "survival_5y": 0.68074,
+  "immune_phenotype": "inflamed",
+  "factors": {
+   "scores": [
+    0.954,
+    -0.443,
+    0.868,
+    0.33,
+    -0.823
+   ],
+   "variance_explained": [
+    0.0819,
+    0.0726,
+    0.0672,
+    0.0617,
+    0.0571
+   ],
+   "view_loadings": {
+    "DNA": [
+     0.2217,
+     0.3956,
+     0.1962,
+     0.1045,
+     0.1627
+    ],
+    "CNV": [
+     0.1738,
+     0.0795,
+     0.3156,
+     0.1164,
+     0.0218
+    ],
+    "STRUCTURAL": [
+     0.0018,
+     0.0693,
+     0.0224,
+     0.2241,
+     0.3812
+    ],
+    "RNA": [
+     0.2936,
+     0.0456,
+     0.0171,
+     0.1429,
+     0.3139
+    ],
+    "EPIGENETIC": [
+     0.0065,
+     0.1127,
+     0.431,
+     0.3049,
+     0.0381
+    ],
+    "IMMUNO": [
+     0.3027,
+     0.2974,
+     0.0176,
+     0.1073,
+     0.0823
+    ]
+   }
+  },
+  "method": "SVD (MOFA-style latent factors on standardised cohort matrix)",
+  "_k": 43,
+  "_dp": {
+   "mechanism": "laplace",
+   "epsilon_per_field": 1.2,
+   "fields": [
+    "consensus_confidence",
+    "risk_index",
+    "survival_5y"
+   ],
+   "n": 3
+  }
+ },
+ "sha256": "8f6171630055b4572a8d189657f6db2112e7612075779c1915d115683bd7d84a"
+}

@@ -1,0 +1,54 @@
+# ONCOPIPE run configuration
+run_id: LUAD-DISCOVERY-001
+seed: 20261209
+cancer_type: LUAD
+cancer_name: Lung adenocarcinoma
+stage: IIB
+platform: NovaSeq X Plus
+threads: 8
+out_dir: outputs
+
+# Synthetic demo patient. Identifiers are FAKE and exist only to exercise the PHI firewall.
+case:
+  identifiers:
+    name: Jane Doe
+    mrn: MRN-8842173
+    email: jane.doe@example.org
+    phone: "+1-415-555-0142"
+    address: 1200 Mission St
+    dob: "1968-04-17"
+    zip: "94103"
+  sex: F
+  notes: >
+    Pt Jane Doe (MRN-8842173, DOB 1968-04-17) seen at 1200 Mission St, ZIP 94103.
+    Contact jane.doe@example.org or +1-415-555-0142. Sequencer host 10.2.4.17.
+  # Drivers spiked into the in-silico variant caller (gene, protein change, VAF)
+  spiked_drivers:
+    - [ALK,    S590T, 0.55]
+    - [ROS1,   S71I,  0.52]
+    - [BRAF,   V600E, 0.53]
+    - [CDKN2A, E293Q, 0.40]
+    - [KEAP1,  R166W, 0.27]
+
+privacy:
+  k_min: 5
+  epsilon: 1.2
+  dp_sensitivity_fraction: 0.01   # sensitivity = 1% of declared field range
+  fail_closed: true
+
+model:
+  cohort_size: 640
+  split: {train: 416, val: 128, test: 96}
+  epochs: 60
+  patience: 8
+  batch_size: 32
+  lr: 0.003
+  weight_decay: 0.0001
+  dropout: 0.15
+
+knowledge:
+  live: true          # try public REST APIs; falls back to cache / offline
+  timeout_s: 4
+  cache_dir: .cache
+
+adapters_dir: adapters   # drop <stage>.py here to run real tools instead of the in-silico engine

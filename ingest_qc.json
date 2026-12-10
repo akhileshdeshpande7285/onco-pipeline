@@ -1,0 +1,37 @@
+{
+ "meta": {
+  "stage": "ingest_qc",
+  "artifact_id": "a06e1d90828e",
+  "parent": "b7b99e64df",
+  "engine": "insilico",
+  "from": "raw",
+  "to": "deidentified",
+  "k": 43,
+  "dp_fields": 0,
+  "seconds": 0.032,
+  "tools_on_path": []
+ },
+ "payload": {
+  "quasi_identifiers": {
+   "age_band": "50-59",
+   "zip3": "941**",
+   "sex": "F",
+   "stage_group": "II"
+  },
+  "cancer_type": "LUAD",
+  "stage": "IIB",
+  "platform": "NovaSeq X Plus",
+  "reads_total": 1000000000,
+  "q30": 94.87,
+  "gc": 39.83,
+  "coverage_tumour": 81,
+  "tools": [
+   "fastp",
+   "FastQC",
+   "MultiQC"
+  ],
+  "patient_token": "PT-5A955BA37D1A",
+  "notes_redacted": "Pt [NAME] ([MRN], DOB [DOB]) seen at [STREET], [ZIP]. Contact [EMAIL] or [PHONE]. Sequencer host [IPV4]."
+ },
+ "sha256": "a06e1d90828ed38332d923088dedc7f0b2a243e25a17125f87bdfab51422d3f3"
+}

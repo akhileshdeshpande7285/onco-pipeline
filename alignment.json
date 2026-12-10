@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "stage": "alignment",
+  "artifact_id": "7d3c5851008b",
+  "parent": "b7b99e64df",
+  "engine": "insilico",
+  "from": "deidentified",
+  "to": "deidentified",
+  "k": 43,
+  "dp_fields": 0,
+  "seconds": 0.0,
+  "tools_on_path": []
+ },
+ "payload": {
+  "mapped_pct": 99.44,
+  "mean_depth": 71,
+  "pct_exome_30x": 94.5,
+  "duplicates_pct": 4.0,
+  "reference": "GRCh38",
+  "insert_size": 292
+ },
+ "sha256": "7d3c5851008beea636313ce168651d992d2b834352f26f02158c25d2adb71db4"
+}

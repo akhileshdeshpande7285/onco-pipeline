@@ -1,0 +1,42 @@
+{
+ "meta": {
+  "stage": "proteomics",
+  "artifact_id": "68a00a4b75c4",
+  "parent": "b7b99e64df",
+  "engine": "insilico",
+  "from": "deidentified",
+  "to": "aggregate",
+  "k": 43,
+  "dp_fields": 1,
+  "seconds": 0.0,
+  "tools_on_path": []
+ },
+ "payload": {
+  "n_proteins": 8224,
+  "n_phosphosites": 12781,
+  "rna_protein_r": 0.53691,
+  "druggable_targets": [
+   "ERBB2",
+   "EGFR",
+   "ALK",
+   "BRAF",
+   "FGFR3"
+  ],
+  "tools": [
+   "MaxQuant",
+   "DIA-NN",
+   "MSstats",
+   "OpenMS"
+  ],
+  "_k": 43,
+  "_dp": {
+   "mechanism": "laplace",
+   "epsilon_per_field": 1.2,
+   "fields": [
+    "rna_protein_r"
+   ],
+   "n": 1
+  }
+ },
+ "sha256": "68a00a4b75c49be6e83419495ba002e608161eef9b3dfc4e209a14f75ba19604"
+}

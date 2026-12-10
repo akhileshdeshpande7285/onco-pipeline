@@ -1,0 +1,450 @@
+{
+ "meta": {
+  "stage": "neoantigen",
+  "artifact_id": "4eeb33707ac3",
+  "parent": "b7b99e64df",
+  "engine": "insilico",
+  "from": "deidentified",
+  "to": "aggregate",
+  "k": 43,
+  "dp_fields": 1,
+  "seconds": 0.002,
+  "tools_on_path": []
+ },
+ "payload": {
+  "hla_alleles": [
+   "HLA-A*24:02",
+   "HLA-B*08:01",
+   "HLA-B*44:02",
+   "HLA-C*07:01",
+   "HLA-C*05:01",
+   "HLA-C*03:04"
+  ],
+  "neoepitopes": [
+   {
+    "gene": "TTN",
+    "mutation": "H264I",
+    "peptide": "TSEKVGEII",
+    "allele": "HLA-C*05:01",
+    "affinity_nm": 5.5,
+    "foreignness": 0.814,
+    "vaf": 0.18643194874768018,
+    "strong": true,
+    "score": 0.4553
+   },
+   {
+    "gene": "MUC16",
+    "mutation": "I899F",
+    "peptide": "KAEHGDIGF",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 20.5,
+    "foreignness": 0.711,
+    "vaf": 0.2740573201752257,
+    "strong": true,
+    "score": 0.3699
+   },
+   {
+    "gene": "CREBBP",
+    "mutation": "C22V",
+    "peptide": "PYHHSVVRF",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 34.1,
+    "foreignness": 0.896,
+    "vaf": 0.15833222211302003,
+    "strong": true,
+    "score": 0.3638
+   },
+   {
+    "gene": "KRAS",
+    "mutation": "I99H",
+    "peptide": "QHLHEVQVP",
+    "allele": "HLA-C*03:04",
+    "affinity_nm": 42.8,
+    "foreignness": 0.593,
+    "vaf": 0.38005902773954336,
+    "strong": true,
+    "score": 0.309
+   },
+   {
+    "gene": "RBM10",
+    "mutation": "I544Y",
+    "peptide": "RYPMYLDCI",
+    "allele": "HLA-C*03:04",
+    "affinity_nm": 60.3,
+    "foreignness": 0.63,
+    "vaf": 0.38041653928135155,
+    "strong": false,
+    "score": 0.3078
+   },
+   {
+    "gene": "KMT2D",
+    "mutation": "E202F",
+    "peptide": "NRRDIHLYF",
+    "allele": "HLA-C*03:04",
+    "affinity_nm": 29.9,
+    "foreignness": 0.558,
+    "vaf": 0.35634860238077315,
+    "strong": true,
+    "score": 0.3016
+   },
+   {
+    "gene": "RNF43",
+    "mutation": "H286D",
+    "peptide": "IDMESKPKA",
+    "allele": "HLA-C*07:01",
+    "affinity_nm": 26.1,
+    "foreignness": 0.71,
+    "vaf": 0.14073179052319232,
+    "strong": true,
+    "score": 0.2938
+   },
+   {
+    "gene": "ZFHX4",
+    "mutation": "S415M",
+    "peptide": "CTWPGLMSN",
+    "allele": "HLA-B*08:01",
+    "affinity_nm": 46.3,
+    "foreignness": 0.661,
+    "vaf": 0.2294859444805156,
+    "strong": true,
+    "score": 0.2814
+   },
+   {
+    "gene": "CSMD3",
+    "mutation": "F35P",
+    "peptide": "PPEKPYQVK",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 71.7,
+    "foreignness": 0.926,
+    "vaf": 0.044800482857532124,
+    "strong": false,
+    "score": 0.2705
+   },
+   {
+    "gene": "MTOR",
+    "mutation": "H97C",
+    "peptide": "NKQCHQYCH",
+    "allele": "HLA-C*07:01",
+    "affinity_nm": 157.3,
+    "foreignness": 0.687,
+    "vaf": 0.16421010247912615,
+    "strong": false,
+    "score": 0.2057
+   },
+   {
+    "gene": "ATM",
+    "mutation": "Q833M",
+    "peptide": "TRKLLPDMQ",
+    "allele": "HLA-C*05:01",
+    "affinity_nm": 144.2,
+    "foreignness": 0.749,
+    "vaf": 0.09526044040973229,
+    "strong": false,
+    "score": 0.2052
+   },
+   {
+    "gene": "ROS1",
+    "mutation": "S71I",
+    "peptide": "WTDAIQIFQ",
+    "allele": "HLA-B*08:01",
+    "affinity_nm": 833.9,
+    "foreignness": 0.744,
+    "vaf": 0.52,
+    "strong": false,
+    "score": 0.2047
+   },
+   {
+    "gene": "ATM",
+    "mutation": "K425G",
+    "peptide": "GYNWKMRYS",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 204.9,
+    "foreignness": 0.567,
+    "vaf": 0.3366902016752973,
+    "strong": false,
+    "score": 0.2003
+   },
+   {
+    "gene": "RYR2",
+    "mutation": "N369G",
+    "peptide": "IRSIGCAHT",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 705.1,
+    "foreignness": 0.882,
+    "vaf": 0.22545859192508624,
+    "strong": false,
+    "score": 0.1842
+   },
+   {
+    "gene": "NF1",
+    "mutation": "E690S",
+    "peptide": "TCSGGHPKT",
+    "allele": "HLA-C*05:01",
+    "affinity_nm": 68.8,
+    "foreignness": 0.618,
+    "vaf": 0.04,
+    "strong": false,
+    "score": 0.1804
+   },
+   {
+    "gene": "PIK3CA",
+    "mutation": "R537Q",
+    "peptide": "NKVMCQQRT",
+    "allele": "HLA-C*07:01",
+    "affinity_nm": 39.3,
+    "foreignness": 0.388,
+    "vaf": 0.2510601242906073,
+    "strong": true,
+    "score": 0.1753
+   },
+   {
+    "gene": "RYR2",
+    "mutation": "S674I",
+    "peptide": "DQTICVIMI",
+    "allele": "HLA-B*08:01",
+    "affinity_nm": 13.4,
+    "foreignness": 0.338,
+    "vaf": 0.12150982200946957,
+    "strong": true,
+    "score": 0.1509
+   },
+   {
+    "gene": "TP53",
+    "mutation": "E899Y",
+    "peptide": "LGCQNWCYR",
+    "allele": "HLA-C*07:01",
+    "affinity_nm": 628.5,
+    "foreignness": 0.576,
+    "vaf": 0.3395439718743489,
+    "strong": false,
+    "score": 0.1453
+   },
+   {
+    "gene": "KMT2D",
+    "mutation": "K366Y",
+    "peptide": "MNVIGWNCY",
+    "allele": "HLA-B*44:02",
+    "affinity_nm": 1131.4,
+    "foreignness": 0.665,
+    "vaf": 0.3915014229051026,
+    "strong": false,
+    "score": 0.1403
+   },
+   {
+    "gene": "PTPRD",
+    "mutation": "N12G",
+    "peptide": "AGSYCGLTK",
+    "allele": "HLA-C*05:01",
+    "affinity_nm": 161.9,
+    "foreignness": 0.405,
+    "vaf": 0.255961828990503,
+    "strong": false,
+    "score": 0.1371
+   },
+   {
+    "gene": "SMARCA4",
+    "mutation": "C461Q",
+    "peptide": "TQEIHSGYT",
+    "allele": "HLA-C*07:01",
+    "affinity_nm": 73.7,
+    "foreignness": 0.318,
+    "vaf": 0.2658442417372078,
+    "strong": false,
+    "score": 0.1298
+   },
+   {
+    "gene": "RYR2",
+    "mutation": "K27Q",
+    "peptide": "PSIKWQKIT",
+    "allele": "HLA-B*08:01",
+    "affinity_nm": 323.7,
+    "foreignness": 0.311,
+    "vaf": 0.3530273994203167,
+    "strong": false,
+    "score": 0.0988
+   },
+   {
+    "gene": "ATM",
+    "mutation": "V520W",
+    "peptide": "NTKRWGAMP",
+    "allele": "HLA-B*08:01",
+    "affinity_nm": 449.7,
+    "foreignness": 0.442,
+    "vaf": 0.13287840689253633,
+    "strong": false,
+    "score": 0.0942
+   },
+   {
+    "gene": "KEAP1",
+    "mutation": "R166W",
+    "peptide": "HDWKHKRIP",
+    "allele": "HLA-B*08:01",
+    "affinity_nm": 55.7,
+    "foreignness": 0.203,
+    "vaf": 0.27,
+    "strong": false,
+    "score": 0.0881
+   },
+   {
+    "gene": "RNF43",
+    "mutation": "H795P",
+    "peptide": "QWPCHVRDH",
+    "allele": "HLA-C*03:04",
+    "affinity_nm": 155.3,
+    "foreignness": 0.241,
+    "vaf": 0.1706426234777131,
+    "strong": false,
+    "score": 0.0731
+   }
+  ],
+  "n_neoepitopes": 25,
+  "strong_binders": 9,
+  "n_vaccine_candidates": 12,
+  "vaccine_candidates": [
+   {
+    "gene": "TTN",
+    "mutation": "H264I",
+    "peptide": "TSEKVGEII",
+    "allele": "HLA-C*05:01",
+    "affinity_nm": 5.5,
+    "foreignness": 0.814,
+    "vaf": 0.18643194874768018,
+    "strong": true,
+    "score": 0.4553
+   },
+   {
+    "gene": "MUC16",
+    "mutation": "I899F",
+    "peptide": "KAEHGDIGF",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 20.5,
+    "foreignness": 0.711,
+    "vaf": 0.2740573201752257,
+    "strong": true,
+    "score": 0.3699
+   },
+   {
+    "gene": "CREBBP",
+    "mutation": "C22V",
+    "peptide": "PYHHSVVRF",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 34.1,
+    "foreignness": 0.896,
+    "vaf": 0.15833222211302003,
+    "strong": true,
+    "score": 0.3638
+   },
+   {
+    "gene": "KRAS",
+    "mutation": "I99H",
+    "peptide": "QHLHEVQVP",
+    "allele": "HLA-C*03:04",
+    "affinity_nm": 42.8,
+    "foreignness": 0.593,
+    "vaf": 0.38005902773954336,
+    "strong": true,
+    "score": 0.309
+   },
+   {
+    "gene": "RBM10",
+    "mutation": "I544Y",
+    "peptide": "RYPMYLDCI",
+    "allele": "HLA-C*03:04",
+    "affinity_nm": 60.3,
+    "foreignness": 0.63,
+    "vaf": 0.38041653928135155,
+    "strong": false,
+    "score": 0.3078
+   },
+   {
+    "gene": "KMT2D",
+    "mutation": "E202F",
+    "peptide": "NRRDIHLYF",
+    "allele": "HLA-C*03:04",
+    "affinity_nm": 29.9,
+    "foreignness": 0.558,
+    "vaf": 0.35634860238077315,
+    "strong": true,
+    "score": 0.3016
+   },
+   {
+    "gene": "RNF43",
+    "mutation": "H286D",
+    "peptide": "IDMESKPKA",
+    "allele": "HLA-C*07:01",
+    "affinity_nm": 26.1,
+    "foreignness": 0.71,
+    "vaf": 0.14073179052319232,
+    "strong": true,
+    "score": 0.2938
+   },
+   {
+    "gene": "ZFHX4",
+    "mutation": "S415M",
+    "peptide": "CTWPGLMSN",
+    "allele": "HLA-B*08:01",
+    "affinity_nm": 46.3,
+    "foreignness": 0.661,
+    "vaf": 0.2294859444805156,
+    "strong": true,
+    "score": 0.2814
+   },
+   {
+    "gene": "CSMD3",
+    "mutation": "F35P",
+    "peptide": "PPEKPYQVK",
+    "allele": "HLA-A*24:02",
+    "affinity_nm": 71.7,
+    "foreignness": 0.926,
+    "vaf": 0.044800482857532124,
+    "strong": false,
+    "score": 0.2705
+   },
+   {
+    "gene": "MTOR",
+    "mutation": "H97C",
+    "peptide": "NKQCHQYCH",
+    "allele": "HLA-C*07:01",
+    "affinity_nm": 157.3,
+    "foreignness": 0.687,
+    "vaf": 0.16421010247912615,
+    "strong": false,
+    "score": 0.2057
+   },
+   {
+    "gene": "ATM",
+    "mutation": "Q833M",
+    "peptide": "TRKLLPDMQ",
+    "allele": "HLA-C*05:01",
+    "affinity_nm": 144.2,
+    "foreignness": 0.749,
+    "vaf": 0.09526044040973229,
+    "strong": false,
+    "score": 0.2052
+   },
+   {
+    "gene": "ROS1",
+    "mutation": "S71I",
+    "peptide": "WTDAIQIFQ",
+    "allele": "HLA-B*08:01",
+    "affinity_nm": 833.9,
+    "foreignness": 0.744,
+    "vaf": 0.52,
+    "strong": false,
+    "score": 0.2047
+   }
+  ],
+  "mean_foreignness": 0.56485,
+  "engine_note": "binding affinity from anchor-position proxy (in-silico), not NetMHCpan",
+  "_k": 43,
+  "_dp": {
+   "mechanism": "laplace",
+   "epsilon_per_field": 1.2,
+   "fields": [
+    "mean_foreignness"
+   ],
+   "n": 1
+  }
+ },
+ "sha256": "4eeb33707ac372c5fd3921675af39f3ebbd89de67eb5262b618f18cbd2aef78f"
+}

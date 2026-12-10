@@ -1,0 +1,66 @@
+{
+ "meta": {
+  "stage": "fusion",
+  "artifact_id": "c9176fc1d03a",
+  "parent": "b7b99e64df",
+  "engine": "insilico",
+  "from": "deidentified",
+  "to": "aggregate",
+  "k": 43,
+  "dp_fields": 1,
+  "seconds": 0.001,
+  "tools_on_path": []
+ },
+ "payload": {
+  "n_sv": 31,
+  "sv_per_mb": 1.01166,
+  "n_fusions": 2,
+  "n_druggable": 2,
+  "fusions": [
+   {
+    "name": "CCDC6-RET",
+    "five": "CCDC6",
+    "three": "RET",
+    "kinase": true,
+    "druggable": true,
+    "therapy": "selpercatinib / pralsetinib",
+    "level": "Level 1",
+    "support_reads": 54,
+    "callers": [
+     "STAR-Fusion",
+     "Arriba"
+    ]
+   },
+   {
+    "name": "TPM3-NTRK1",
+    "five": "TPM3",
+    "three": "NTRK1",
+    "kinase": true,
+    "druggable": true,
+    "therapy": "larotrectinib / entrectinib",
+    "level": "Level 1",
+    "support_reads": 57,
+    "callers": [
+     "STAR-Fusion",
+     "Arriba"
+    ]
+   }
+  ],
+  "sv_types": {
+   "DEL": 10,
+   "DUP": 6,
+   "INV": 6,
+   "BND": 9
+  },
+  "_k": 43,
+  "_dp": {
+   "mechanism": "laplace",
+   "epsilon_per_field": 1.2,
+   "fields": [
+    "sv_per_mb"
+   ],
+   "n": 1
+  }
+ },
+ "sha256": "c9176fc1d03acd86c8cc46d1cfc626ee399766a0e6cbf4e182a4f70c8ada2fa4"
+}

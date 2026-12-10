@@ -1,0 +1,242 @@
+{
+ "meta": {
+  "stage": "rna",
+  "artifact_id": "0a3909d5892b",
+  "parent": "b7b99e64df",
+  "engine": "insilico",
+  "from": "deidentified",
+  "to": "aggregate",
+  "k": 43,
+  "dp_fields": 3,
+  "seconds": 0.001,
+  "tools_on_path": []
+ },
+ "payload": {
+  "n_de": 74,
+  "subtype": "ERBB2-amplified",
+  "immune_score": 0.58622,
+  "stromal_score": 0.17792,
+  "proliferation": 0.16652,
+  "de_top": [
+   {
+    "gene": "ALK",
+    "log2fc": 6.379,
+    "padj_log10": 4.495
+   },
+   {
+    "gene": "ROS1",
+    "log2fc": 2.637,
+    "padj_log10": 2.512
+   },
+   {
+    "gene": "BRAF",
+    "log2fc": 2.262,
+    "padj_log10": 3.112
+   },
+   {
+    "gene": "CDKN2A",
+    "log2fc": 1.59,
+    "padj_log10": 3.975
+   },
+   {
+    "gene": "KEAP1",
+    "log2fc": -2.274,
+    "padj_log10": 2.6
+   },
+   {
+    "gene": "ERBB2",
+    "log2fc": 0.115,
+    "padj_log10": 1.846
+   },
+   {
+    "gene": "MLH1",
+    "log2fc": -2.87,
+    "padj_log10": 4.252
+   },
+   {
+    "gene": "KMT2D",
+    "log2fc": 5.067,
+    "padj_log10": 1.647
+   },
+   {
+    "gene": "CREBBP",
+    "log2fc": -2.862,
+    "padj_log10": 4.107
+   },
+   {
+    "gene": "GENE0",
+    "log2fc": -3.272,
+    "padj_log10": 1.693
+   },
+   {
+    "gene": "GENE1",
+    "log2fc": 0.97,
+    "padj_log10": 1.963
+   },
+   {
+    "gene": "GENE2",
+    "log2fc": 0.355,
+    "padj_log10": 3.584
+   },
+   {
+    "gene": "GENE3",
+    "log2fc": 1.703,
+    "padj_log10": 3.161
+   },
+   {
+    "gene": "GENE4",
+    "log2fc": 2.211,
+    "padj_log10": 3.155
+   },
+   {
+    "gene": "GENE5",
+    "log2fc": 1.101,
+    "padj_log10": 4.62
+   },
+   {
+    "gene": "GENE6",
+    "log2fc": -2.849,
+    "padj_log10": 3.532
+   },
+   {
+    "gene": "GENE7",
+    "log2fc": 1.061,
+    "padj_log10": 5.472
+   },
+   {
+    "gene": "GENE8",
+    "log2fc": 2.506,
+    "padj_log10": 2.479
+   },
+   {
+    "gene": "GENE9",
+    "log2fc": 0.388,
+    "padj_log10": 5.423
+   },
+   {
+    "gene": "GENE10",
+    "log2fc": 4.774,
+    "padj_log10": 1.614
+   },
+   {
+    "gene": "GENE11",
+    "log2fc": 1.196,
+    "padj_log10": 3.637
+   },
+   {
+    "gene": "GENE12",
+    "log2fc": -2.112,
+    "padj_log10": 4.666
+   },
+   {
+    "gene": "GENE13",
+    "log2fc": 2.489,
+    "padj_log10": 2.074
+   },
+   {
+    "gene": "GENE14",
+    "log2fc": 0.91,
+    "padj_log10": 1.802
+   },
+   {
+    "gene": "GENE15",
+    "log2fc": -2.518,
+    "padj_log10": 5.447
+   },
+   {
+    "gene": "GENE16",
+    "log2fc": 1.273,
+    "padj_log10": 4.924
+   },
+   {
+    "gene": "GENE17",
+    "log2fc": 2.617,
+    "padj_log10": 4.274
+   },
+   {
+    "gene": "GENE18",
+    "log2fc": -2.577,
+    "padj_log10": 4.651
+   },
+   {
+    "gene": "GENE19",
+    "log2fc": 1.085,
+    "padj_log10": 3.85
+   },
+   {
+    "gene": "GENE20",
+    "log2fc": -1.698,
+    "padj_log10": 2.885
+   },
+   {
+    "gene": "GENE21",
+    "log2fc": 0.416,
+    "padj_log10": 4.585
+   },
+   {
+    "gene": "GENE22",
+    "log2fc": 1.371,
+    "padj_log10": 4.597
+   },
+   {
+    "gene": "GENE23",
+    "log2fc": 1.235,
+    "padj_log10": 1.867
+   },
+   {
+    "gene": "GENE24",
+    "log2fc": 9.085,
+    "padj_log10": 3.931
+   },
+   {
+    "gene": "GENE25",
+    "log2fc": 3.686,
+    "padj_log10": 1.553
+   },
+   {
+    "gene": "GENE26",
+    "log2fc": 7.445,
+    "padj_log10": 6.351
+   },
+   {
+    "gene": "GENE27",
+    "log2fc": 3.764,
+    "padj_log10": 4.885
+   },
+   {
+    "gene": "GENE28",
+    "log2fc": 8.964,
+    "padj_log10": 1.41
+   },
+   {
+    "gene": "GENE29",
+    "log2fc": 5.232,
+    "padj_log10": 2.555
+   },
+   {
+    "gene": "GENE30",
+    "log2fc": 2.117,
+    "padj_log10": 3.632
+   }
+  ],
+  "tools": [
+   "STAR",
+   "Salmon",
+   "DESeq2",
+   "ESTIMATE",
+   "ssGSEA"
+  ],
+  "_k": 43,
+  "_dp": {
+   "mechanism": "laplace",
+   "epsilon_per_field": 1.2,
+   "fields": [
+    "immune_score",
+    "proliferation",
+    "stromal_score"
+   ],
+   "n": 3
+  }
+ },
+ "sha256": "0a3909d5892bb0696cb7f8d71bd51020f5da3b7853dbc693d321e707dc894728"
+}

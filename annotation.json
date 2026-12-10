@@ -1,0 +1,60 @@
+{
+ "meta": {
+  "stage": "annotation",
+  "artifact_id": "09be70b7081f",
+  "parent": "b7b99e64df",
+  "engine": "insilico",
+  "from": "deidentified",
+  "to": "aggregate",
+  "k": 43,
+  "dp_fields": 0,
+  "seconds": 0.0,
+  "tools_on_path": []
+ },
+ "payload": {
+  "n_annotated": 70,
+  "actionable": [
+   {
+    "gene": "BRAF",
+    "alteration": "V600E",
+    "therapy": "dabrafenib + trametinib",
+    "level": "Level 1 (NSCLC)",
+    "pathway": "RTK/RAS/MAPK",
+    "source": "local-table"
+   },
+   {
+    "gene": "CDKN2A",
+    "alteration": "E293Q",
+    "therapy": "CDK4/6 inhibitors (investigational)",
+    "level": "Level 4 (investigational)",
+    "pathway": "p53/cell cycle",
+    "source": "local-table"
+   },
+   {
+    "gene": "KEAP1",
+    "alteration": "R166W",
+    "therapy": "glutaminase / mTOR inhibitors (preclinical)",
+    "level": "Level 4 (investigational)",
+    "pathway": "other",
+    "source": "local-table"
+   }
+  ],
+  "n_actionable": 3,
+  "n_pathways": 3,
+  "consequences": {
+   "missense": 54,
+   "nonsense": 4,
+   "frameshift": 2,
+   "splice": 2
+  },
+  "databases": [
+   "VEP",
+   "ClinVar",
+   "OncoKB",
+   "CIViC",
+   "COSMIC"
+  ],
+  "_k": 43
+ },
+ "sha256": "09be70b7081f2be7d530b03f409e08f4f7f829db294d405fdfcd4d87eccf0e18"
+}

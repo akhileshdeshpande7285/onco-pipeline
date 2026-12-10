@@ -1,0 +1,52 @@
+{
+ "meta": {
+  "stage": "singlecell",
+  "artifact_id": "2d62212d7e77",
+  "parent": "b7b99e64df",
+  "engine": "insilico",
+  "from": "deidentified",
+  "to": "aggregate",
+  "k": 43,
+  "dp_fields": 2,
+  "seconds": 0.0,
+  "tools_on_path": []
+ },
+ "payload": {
+  "n_cells": 4510,
+  "n_clusters": 12,
+  "cell_types": {
+   "Malignant epithelial": 0.52621,
+   "CD8+ T": 0.1124,
+   "CD4+ T": 0.06822,
+   "Fibroblast": 0.05467,
+   "Macrophage M2": 0.04887,
+   "Macrophage M1": 0.0577,
+   "NK": 0.02218,
+   "Endothelial": 0.02843,
+   "Regulatory T": 0.02174,
+   "Dendritic": 0.0184,
+   "B plasma": 0.03709,
+   "Mast": 0.00409
+  },
+  "malignant_fraction": 0.51508,
+  "cd8_fraction": 0.11228,
+  "t_cell_fraction": 0.20236,
+  "tools": [
+   "Cell Ranger",
+   "Scanpy",
+   "Harmony",
+   "inferCNV"
+  ],
+  "_k": 43,
+  "_dp": {
+   "mechanism": "laplace",
+   "epsilon_per_field": 1.2,
+   "fields": [
+    "cd8_fraction",
+    "malignant_fraction"
+   ],
+   "n": 2
+  }
+ },
+ "sha256": "2d62212d7e77e8c04240e532624426c9d884b2bbd80e9f931d815d8abd3ef65b"
+}

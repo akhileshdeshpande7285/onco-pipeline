@@ -1,0 +1,641 @@
+{
+ "meta": {
+  "stage": "variant",
+  "artifact_id": "fafc5093d0de",
+  "parent": "b7b99e64df",
+  "engine": "insilico",
+  "from": "deidentified",
+  "to": "deidentified",
+  "k": 43,
+  "dp_fields": 0,
+  "seconds": 0.003,
+  "tools_on_path": []
+ },
+ "payload": {
+  "n_calls": 70,
+  "n_snv": 68,
+  "n_indel": 2,
+  "tmb": 2.33333,
+  "tmb_class": "TMB-L",
+  "msi": 0.17557,
+  "msi_status": "MSS",
+  "hrd": 0.21623,
+  "n_drivers": 5,
+  "drivers": [
+   {
+    "gene": "ALK",
+    "aa": "S590T",
+    "vaf": 0.55,
+    "type": "SNV",
+    "driver": true,
+    "pathway": "RTK/RAS/MAPK"
+   },
+   {
+    "gene": "ROS1",
+    "aa": "S71I",
+    "vaf": 0.52,
+    "type": "SNV",
+    "driver": true,
+    "pathway": "RTK/RAS/MAPK"
+   },
+   {
+    "gene": "BRAF",
+    "aa": "V600E",
+    "vaf": 0.53,
+    "type": "SNV",
+    "driver": true,
+    "pathway": "RTK/RAS/MAPK"
+   },
+   {
+    "gene": "CDKN2A",
+    "aa": "E293Q",
+    "vaf": 0.4,
+    "type": "SNV",
+    "driver": true,
+    "pathway": "p53/cell cycle"
+   },
+   {
+    "gene": "KEAP1",
+    "aa": "R166W",
+    "vaf": 0.27,
+    "type": "SNV",
+    "driver": true,
+    "pathway": "other"
+   }
+  ],
+  "variants": [
+   {
+    "gene": "ALK",
+    "aa": "S590T",
+    "vaf": 0.55,
+    "type": "SNV",
+    "driver": true,
+    "pathway": "RTK/RAS/MAPK"
+   },
+   {
+    "gene": "ROS1",
+    "aa": "S71I",
+    "vaf": 0.52,
+    "type": "SNV",
+    "driver": true,
+    "pathway": "RTK/RAS/MAPK"
+   },
+   {
+    "gene": "BRAF",
+    "aa": "V600E",
+    "vaf": 0.53,
+    "type": "SNV",
+    "driver": true,
+    "pathway": "RTK/RAS/MAPK"
+   },
+   {
+    "gene": "CDKN2A",
+    "aa": "E293Q",
+    "vaf": 0.4,
+    "type": "SNV",
+    "driver": true,
+    "pathway": "p53/cell cycle"
+   },
+   {
+    "gene": "KEAP1",
+    "aa": "R166W",
+    "vaf": 0.27,
+    "type": "SNV",
+    "driver": true,
+    "pathway": "other"
+   },
+   {
+    "gene": "KRAS",
+    "aa": "I99H",
+    "vaf": 0.38005902773954336,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "RTK/RAS/MAPK"
+   },
+   {
+    "gene": "ZFHX4",
+    "aa": "D278S",
+    "vaf": 0.0969773415543996,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "CSMD3",
+    "aa": "F35P",
+    "vaf": 0.044800482857532124,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "MUC16",
+    "aa": "I899F",
+    "vaf": 0.2740573201752257,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "RNF43",
+    "aa": "N637M",
+    "vaf": 0.2239582757205982,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "MTOR",
+    "aa": "L119V",
+    "vaf": 0.3336498605953763,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "LRP1B",
+    "aa": "L873E",
+    "vaf": 0.21700090597044527,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "TP53",
+    "aa": "E899Y",
+    "vaf": 0.3395439718743489,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "p53/cell cycle"
+   },
+   {
+    "gene": "ZFHX4",
+    "aa": "Q525Y",
+    "vaf": 0.33624553161916887,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "ATM",
+    "aa": "K425G",
+    "vaf": 0.3366902016752973,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "ATM",
+    "aa": "L444K",
+    "vaf": 0.46836489486972277,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "TTN",
+    "aa": "H264I",
+    "vaf": 0.18643194874768018,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "TTN",
+    "aa": "F492H",
+    "vaf": 0.24337147708484208,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "ATM",
+    "aa": "Q833M",
+    "vaf": 0.09526044040973229,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "KMT2D",
+    "aa": "K366Y",
+    "vaf": 0.3915014229051026,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "SMARCA4",
+    "aa": "C461Q",
+    "vaf": 0.2658442417372078,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "RYR2",
+    "aa": "N369G",
+    "vaf": 0.22545859192508624,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "RNF43",
+    "aa": "H795P",
+    "vaf": 0.1706426234777131,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "KMT2D",
+    "aa": "Y718W",
+    "vaf": 0.1870914133174792,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "ATM",
+    "aa": "V520W",
+    "vaf": 0.13287840689253633,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "RBM10",
+    "aa": "A264V",
+    "vaf": 0.39883691656640036,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "PIK3CA",
+    "aa": "R537Q",
+    "vaf": 0.2510601242906073,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "TP53",
+    "aa": "N39I",
+    "vaf": 0.26899731761730666,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "p53/cell cycle"
+   },
+   {
+    "gene": "TP53",
+    "aa": "V780G",
+    "vaf": 0.15635793852374227,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "p53/cell cycle"
+   },
+   {
+    "gene": "KMT2D",
+    "aa": "C523H",
+    "vaf": 0.2049438287444464,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "RYR2",
+    "aa": "S674I",
+    "vaf": 0.12150982200946957,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "RYR2",
+    "aa": "K27Q",
+    "vaf": 0.3530273994203167,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "RNF43",
+    "aa": "H286D",
+    "vaf": 0.14073179052319232,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "NRAS",
+    "aa": "Y270F",
+    "vaf": 0.5479505614552638,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "RTK/RAS/MAPK"
+   },
+   {
+    "gene": "NF1",
+    "aa": "E690S",
+    "vaf": 0.04,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "RTK/RAS/MAPK"
+   },
+   {
+    "gene": "CSMD3",
+    "aa": "Q156F",
+    "vaf": 0.17327098010031516,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "RYR2",
+    "aa": "I700Y",
+    "vaf": 0.13269180545142276,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "PTPRD",
+    "aa": "S741I",
+    "vaf": 0.11867916424563467,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "STK11",
+    "aa": "T874A",
+    "vaf": 0.30871541197393465,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "MTOR",
+    "aa": "H97C",
+    "vaf": 0.16421010247912615,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "EGFR",
+    "aa": "E548G",
+    "vaf": 0.2163830277106494,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "RTK/RAS/MAPK"
+   },
+   {
+    "gene": "NRAS",
+    "aa": "M698F",
+    "vaf": 0.2041156920458463,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "RTK/RAS/MAPK"
+   },
+   {
+    "gene": "KRAS",
+    "aa": "A27S",
+    "vaf": 0.3230312731982024,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "RTK/RAS/MAPK"
+   },
+   {
+    "gene": "ZFHX4",
+    "aa": "V431P",
+    "vaf": 0.28403226097919865,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "MUC16",
+    "aa": "Y183Q",
+    "vaf": 0.10357687615964777,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "LRP1B",
+    "aa": "P570I",
+    "vaf": 0.14587069502523856,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "RBM10",
+    "aa": "I544Y",
+    "vaf": 0.38041653928135155,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "NF1",
+    "aa": "S386A",
+    "vaf": 0.360333332303537,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "RTK/RAS/MAPK"
+   },
+   {
+    "gene": "ATM",
+    "aa": "T123D",
+    "vaf": 0.46590465007595827,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "ZFHX4",
+    "aa": "D685I",
+    "vaf": 0.043710389595918046,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "KRAS",
+    "aa": "K433D",
+    "vaf": 0.06167098178706337,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "RTK/RAS/MAPK"
+   },
+   {
+    "gene": "SMARCA4",
+    "aa": "V380K",
+    "vaf": 0.04,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "CREBBP",
+    "aa": "C22V",
+    "vaf": 0.15833222211302003,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "PTPRD",
+    "aa": "N12G",
+    "vaf": 0.255961828990503,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "ATM",
+    "aa": "D445C",
+    "vaf": 0.06737793471095614,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "ZFHX4",
+    "aa": "Q540T",
+    "vaf": 0.31623062889688663,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "ZFHX4",
+    "aa": "S415M",
+    "vaf": 0.2294859444805156,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "PTPRD",
+    "aa": "M88T",
+    "vaf": 0.23586835564427444,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "EGFR",
+    "aa": "N892M",
+    "vaf": 0.04,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "RTK/RAS/MAPK"
+   },
+   {
+    "gene": "KMT2D",
+    "aa": "H339D",
+    "vaf": 0.21210128550346566,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "ZFHX4",
+    "aa": "P760M",
+    "vaf": 0.29936123753999827,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "CREBBP",
+    "aa": "A776Y",
+    "vaf": 0.3179230020140831,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "CREBBP",
+    "aa": "R507K",
+    "vaf": 0.056100012479856624,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "KMT2D",
+    "aa": "E202F",
+    "vaf": 0.35634860238077315,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "NF1",
+    "aa": "L655S",
+    "vaf": 0.33803982172100094,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "RTK/RAS/MAPK"
+   },
+   {
+    "gene": "PTPRD",
+    "aa": "A349C",
+    "vaf": 0.18098207829546273,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "RBM10",
+    "aa": "C647F",
+    "vaf": 0.25047571658519896,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "RYR2",
+    "aa": "D290W",
+    "vaf": 0.2464144284387509,
+    "type": "SNV",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "KMT2D",
+    "aa": "H168S",
+    "vaf": 0.04,
+    "type": "indel",
+    "driver": false,
+    "pathway": "other"
+   },
+   {
+    "gene": "MTOR",
+    "aa": "F841N",
+    "vaf": 0.1075057010739201,
+    "type": "indel",
+    "driver": false,
+    "pathway": "other"
+   }
+  ],
+  "signatures": {
+   "SBS4 (tobacco)": 0.4734,
+   "SBS1 (ageing)": 0.3009,
+   "SBS2/13 (APOBEC)": 0.135,
+   "SBS3 (HRD)": 0.0856,
+   "other": 0.0052
+  },
+  "callers": [
+   "Mutect2",
+   "Strelka2"
+  ]
+ },
+ "sha256": "fafc5093d0def68fb439f14abbb7419231220fd9a411c3dd16f435d775d042a2"
+}

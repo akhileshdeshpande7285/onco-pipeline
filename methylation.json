@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "stage": "methylation",
+  "artifact_id": "8ad345e2f87f",
+  "parent": "b7b99e64df",
+  "engine": "insilico",
+  "from": "deidentified",
+  "to": "aggregate",
+  "k": 43,
+  "dp_fields": 1,
+  "seconds": 0.0,
+  "tools_on_path": []
+ },
+ "payload": {
+  "global_methylation": 0.52213,
+  "promoters": {
+   "MGMT": 0.4242,
+   "CDKN2A": 0.4027,
+   "MLH1": 0.4249,
+   "BRCA1": 0.0776,
+   "RASSF1": 0.5532,
+   "GATA6": 0.4202,
+   "HNF1A": 0.0416,
+   "CDH1": 0.182,
+   "ESR1": 0.014
+  },
+  "silenced": [],
+  "silenced_promoters": 0,
+  "cimp": 0,
+  "mgmt_methylated": 0,
+  "silence_threshold": 0.7,
+  "array": "Illumina EPIC",
+  "tools": [
+   "SeSAMe",
+   "minfi"
+  ],
+  "_k": 43,
+  "_dp": {
+   "mechanism": "laplace",
+   "epsilon_per_field": 1.2,
+   "fields": [
+    "global_methylation"
+   ],
+   "n": 1
+  }
+ },
+ "sha256": "8ad345e2f87fd17eeb112e8610135213b07cf4c680b061753b27567bdffa45cd"
+}

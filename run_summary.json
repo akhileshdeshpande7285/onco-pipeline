@@ -1,0 +1,409 @@
+{
+ "run_id": "LUAD-DISCOVERY-001",
+ "version": "2026.1",
+ "total_seconds": 1.16,
+ "ledger": {
+  "intact": true,
+  "entries": 26,
+  "head": "ba8d358d65d4b043173f07a81f632d397023eb0eb5fd4cf53dd5a71d6b6558f2"
+ },
+ "privacy": {
+  "k_min": 43,
+  "epsilon": 1.2,
+  "pseudonymised": 7,
+  "dp_fields": 16,
+  "quarantined": 0,
+  "phi_classes_blocked": [
+   "dob",
+   "email",
+   "ipv4",
+   "mrn",
+   "name",
+   "phone",
+   "street",
+   "zip"
+  ]
+ },
+ "knowledge": {
+  "log": [
+   {
+    "stage": "ingest_qc",
+    "source": "ncbi",
+    "query": "LUAD whole exome sequencing protocol",
+    "status": "unreachable",
+    "ms": 20
+   },
+   {
+    "stage": "ingest_qc",
+    "source": "ncbi",
+    "query": "LUAD RNA-seq dataset",
+    "status": "unreachable",
+    "ms": 0
+   },
+   {
+    "stage": "annotation",
+    "source": "ensembl",
+    "query": "ALK",
+    "status": "offline",
+    "ms": 0
+   },
+   {
+    "stage": "annotation",
+    "source": "uniprot",
+    "query": "ALK",
+    "status": "offline",
+    "ms": 0
+   },
+   {
+    "stage": "annotation",
+    "source": "opentargets",
+    "query": "ALK",
+    "status": "offline",
+    "ms": 0
+   },
+   {
+    "stage": "annotation",
+    "source": "ensembl",
+    "query": "ROS1",
+    "status": "offline",
+    "ms": 0
+   },
+   {
+    "stage": "annotation",
+    "source": "uniprot",
+    "query": "ROS1",
+    "status": "offline",
+    "ms": 0
+   },
+   {
+    "stage": "annotation",
+    "source": "opentargets",
+    "query": "ROS1",
+    "status": "offline",
+    "ms": 0
+   },
+   {
+    "stage": "annotation",
+    "source": "ncbi",
+    "query": "LUAD ALK resistance mechanism",
+    "status": "offline",
+    "ms": 0
+   },
+   {
+    "stage": "methylation",
+    "source": "ncbi",
+    "query": "LUAD methylation EPIC array",
+    "status": "offline",
+    "ms": 0
+   },
+   {
+    "stage": "rna",
+    "source": "ncbi",
+    "query": "LUAD immune microenvironment transcriptome",
+    "status": "offline",
+    "ms": 0
+   },
+   {
+    "stage": "integration",
+    "source": "gdc",
+    "query": "TCGA-LUAD",
+    "status": "offline",
+    "ms": 0
+   },
+   {
+    "stage": "integration",
+    "source": "cbioportal",
+    "query": "CDKN2A/LUAD",
+    "status": "offline",
+    "ms": 0
+   },
+   {
+    "stage": "integration",
+    "source": "ncbi",
+    "query": "LUAD TPM3-NTRK1 fusion multi-omics subtype outcome",
+    "status": "offline",
+    "ms": 0
+   }
+  ],
+  "counts": {
+   "live": 0,
+   "cache": 0,
+   "offline": 12,
+   "unreachable": 2
+  }
+ },
+ "tools": {
+  "n_tools": 105,
+  "n_domains": 33,
+  "n_cli": 62,
+  "n_detected": 0,
+  "n_fallback": 105,
+  "per_domain": {
+   "Acquisition": 4,
+   "QC": 6,
+   "Alignment": 3,
+   "Somatic SNV/indel": 6,
+   "Annotation": 3,
+   "Signatures": 2,
+   "CNV": 4,
+   "Structural variants": 3,
+   "Fusion": 3,
+   "Methylation": 6,
+   "Quantification": 4,
+   "Expression / DE": 3,
+   "Immune deconvolution": 2,
+   "Pathway": 2,
+   "Splicing": 2,
+   "Single cell": 8,
+   "Proteomics": 6,
+   "HLA typing": 2,
+   "Neoantigen": 4,
+   "Clonality": 2,
+   "Integration": 4,
+   "ML": 5,
+   "Knowledge": 9,
+   "Workflow": 2,
+   "Container": 1,
+   "Environment": 1,
+   "Observability": 2,
+   "Compute": 1,
+   "Reporting": 1,
+   "Privacy": 1,
+   "Structure": 1,
+   "Drug-gene": 1,
+   "Visualisation": 1
+  }
+ },
+ "stages": {
+  "population_k": {
+   "patient_class": 43,
+   "classes": 305
+  },
+  "ingest_qc": {
+   "stage": "ingest_qc",
+   "artifact_id": "a06e1d90828e",
+   "parent": "b7b99e64df",
+   "engine": "insilico",
+   "from": "raw",
+   "to": "deidentified",
+   "k": 43,
+   "dp_fields": 0,
+   "seconds": 0.032,
+   "tools_on_path": []
+  },
+  "alignment": {
+   "stage": "alignment",
+   "artifact_id": "7d3c5851008b",
+   "parent": "b7b99e64df",
+   "engine": "insilico",
+   "from": "deidentified",
+   "to": "deidentified",
+   "k": 43,
+   "dp_fields": 0,
+   "seconds": 0.0,
+   "tools_on_path": []
+  },
+  "variant": {
+   "stage": "variant",
+   "artifact_id": "fafc5093d0de",
+   "parent": "b7b99e64df",
+   "engine": "insilico",
+   "from": "deidentified",
+   "to": "deidentified",
+   "k": 43,
+   "dp_fields": 0,
+   "seconds": 0.003,
+   "tools_on_path": []
+  },
+  "annotation": {
+   "stage": "annotation",
+   "artifact_id": "09be70b7081f",
+   "parent": "b7b99e64df",
+   "engine": "insilico",
+   "from": "deidentified",
+   "to": "aggregate",
+   "k": 43,
+   "dp_fields": 0,
+   "seconds": 0.0,
+   "tools_on_path": []
+  },
+  "cnv": {
+   "stage": "cnv",
+   "artifact_id": "8dc4b098fe35",
+   "parent": "b7b99e64df",
+   "engine": "insilico",
+   "from": "deidentified",
+   "to": "aggregate",
+   "k": 43,
+   "dp_fields": 4,
+   "seconds": 0.002,
+   "tools_on_path": []
+  },
+  "fusion": {
+   "stage": "fusion",
+   "artifact_id": "c9176fc1d03a",
+   "parent": "b7b99e64df",
+   "engine": "insilico",
+   "from": "deidentified",
+   "to": "aggregate",
+   "k": 43,
+   "dp_fields": 1,
+   "seconds": 0.001,
+   "tools_on_path": []
+  },
+  "methylation": {
+   "stage": "methylation",
+   "artifact_id": "8ad345e2f87f",
+   "parent": "b7b99e64df",
+   "engine": "insilico",
+   "from": "deidentified",
+   "to": "aggregate",
+   "k": 43,
+   "dp_fields": 1,
+   "seconds": 0.0,
+   "tools_on_path": []
+  },
+  "rna": {
+   "stage": "rna",
+   "artifact_id": "0a3909d5892b",
+   "parent": "b7b99e64df",
+   "engine": "insilico",
+   "from": "deidentified",
+   "to": "aggregate",
+   "k": 43,
+   "dp_fields": 3,
+   "seconds": 0.001,
+   "tools_on_path": []
+  },
+  "singlecell": {
+   "stage": "singlecell",
+   "artifact_id": "2d62212d7e77",
+   "parent": "b7b99e64df",
+   "engine": "insilico",
+   "from": "deidentified",
+   "to": "aggregate",
+   "k": 43,
+   "dp_fields": 2,
+   "seconds": 0.0,
+   "tools_on_path": []
+  },
+  "proteomics": {
+   "stage": "proteomics",
+   "artifact_id": "68a00a4b75c4",
+   "parent": "b7b99e64df",
+   "engine": "insilico",
+   "from": "deidentified",
+   "to": "aggregate",
+   "k": 43,
+   "dp_fields": 1,
+   "seconds": 0.0,
+   "tools_on_path": []
+  },
+  "neoantigen": {
+   "stage": "neoantigen",
+   "artifact_id": "4eeb33707ac3",
+   "parent": "b7b99e64df",
+   "engine": "insilico",
+   "from": "deidentified",
+   "to": "aggregate",
+   "k": 43,
+   "dp_fields": 1,
+   "seconds": 0.002,
+   "tools_on_path": []
+  },
+  "integration": {
+   "stage": "integration",
+   "artifact_id": "8f6171630055",
+   "parent": "b7b99e64df",
+   "engine": "insilico",
+   "from": "aggregate",
+   "to": "model",
+   "k": 43,
+   "dp_fields": 3,
+   "seconds": 0.003,
+   "tools_on_path": []
+  },
+  "model": {
+   "stage": "model",
+   "artifact_id": "da7568e99770",
+   "seconds": 1.112
+  }
+ },
+ "inference": {
+  "phenotype": "MSI-high",
+  "phenotype_short": "MSI",
+  "probability": 0.45644586794524217,
+  "class_probs": [
+   0.0173,
+   0.3338,
+   0.0175,
+   0.4564,
+   0.0042,
+   0.1504,
+   0.0195,
+   0.0008
+  ],
+  "risk": 0.0942086859872766,
+  "response": 0.6170616736844724,
+  "attention": {
+   "DNA": 0.1138,
+   "CNV": 0.3096,
+   "STRUCTURAL": 0.1629,
+   "RNA": 0.0915,
+   "EPIGENETIC": 0.0747,
+   "IMMUNO": 0.2475
+  },
+  "attribution": [
+   [
+    "tmb",
+    0.47751453766892843
+   ],
+   [
+    "msi",
+    -0.4302429639161508
+   ],
+   [
+    "loh_fraction",
+    -0.37075525490228944
+   ],
+   [
+    "strong_binders",
+    -0.3136426567034507
+   ]
+  ],
+  "features": {
+   "tmb": 2.33333,
+   "msi": 0.17557,
+   "hrd": 0.21623,
+   "n_drivers": 5.0,
+   "purity": 0.55209,
+   "ploidy": 3.42524,
+   "loh_fraction": 0.44765,
+   "cnv_burden": 0.30297,
+   "n_fusions": 2.0,
+   "sv_per_mb": 1.01166,
+   "n_amp": 1.0,
+   "n_del": 2.0,
+   "immune_score": 0.58622,
+   "stromal_score": 0.17792,
+   "proliferation": 0.16652,
+   "rna_protein_r": 0.53691,
+   "global_methylation": 0.52213,
+   "mgmt_methylated": 0.0,
+   "cimp": 0.0,
+   "silenced_promoters": 0.0,
+   "malignant_fraction": 0.51508,
+   "cd8_fraction": 0.11228,
+   "n_neoepitopes": 25.0,
+   "strong_binders": 9.0
+  }
+ },
+ "metrics": {
+  "accuracy": 0.8541666666666666,
+  "macro_f1": 0.8488491974804002,
+  "risk_auroc": 0.9444158517756047,
+  "response_rmse": 0.22963558510372079,
+  "n_params": 27034,
+  "epochs_run": 21
+ }
+}

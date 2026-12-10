@@ -1,0 +1,3261 @@
+{
+ "summary": {
+  "run_id": "LUAD-DISCOVERY-001",
+  "version": "2026.1",
+  "total_seconds": 1.16,
+  "ledger": {
+   "intact": true,
+   "entries": 26,
+   "head": "ba8d358d65d4b043173f07a81f632d397023eb0eb5fd4cf53dd5a71d6b6558f2"
+  },
+  "privacy": {
+   "k_min": 43,
+   "epsilon": 1.2,
+   "pseudonymised": 7,
+   "dp_fields": 16,
+   "quarantined": 0,
+   "phi_classes_blocked": [
+    "dob",
+    "email",
+    "ipv4",
+    "mrn",
+    "name",
+    "phone",
+    "street",
+    "zip"
+   ]
+  },
+  "knowledge": {
+   "log": [
+    {
+     "stage": "ingest_qc",
+     "source": "ncbi",
+     "query": "LUAD whole exome sequencing protocol",
+     "status": "unreachable",
+     "ms": 20
+    },
+    {
+     "stage": "ingest_qc",
+     "source": "ncbi",
+     "query": "LUAD RNA-seq dataset",
+     "status": "unreachable",
+     "ms": 0
+    },
+    {
+     "stage": "annotation",
+     "source": "ensembl",
+     "query": "ALK",
+     "status": "offline",
+     "ms": 0
+    },
+    {
+     "stage": "annotation",
+     "source": "uniprot",
+     "query": "ALK",
+     "status": "offline",
+     "ms": 0
+    },
+    {
+     "stage": "annotation",
+     "source": "opentargets",
+     "query": "ALK",
+     "status": "offline",
+     "ms": 0
+    },
+    {
+     "stage": "annotation",
+     "source": "ensembl",
+     "query": "ROS1",
+     "status": "offline",
+     "ms": 0
+    },
+    {
+     "stage": "annotation",
+     "source": "uniprot",
+     "query": "ROS1",
+     "status": "offline",
+     "ms": 0
+    },
+    {
+     "stage": "annotation",
+     "source": "opentargets",
+     "query": "ROS1",
+     "status": "offline",
+     "ms": 0
+    },
+    {
+     "stage": "annotation",
+     "source": "ncbi",
+     "query": "LUAD ALK resistance mechanism",
+     "status": "offline",
+     "ms": 0
+    },
+    {
+     "stage": "methylation",
+     "source": "ncbi",
+     "query": "LUAD methylation EPIC array",
+     "status": "offline",
+     "ms": 0
+    },
+    {
+     "stage": "rna",
+     "source": "ncbi",
+     "query": "LUAD immune microenvironment transcriptome",
+     "status": "offline",
+     "ms": 0
+    },
+    {
+     "stage": "integration",
+     "source": "gdc",
+     "query": "TCGA-LUAD",
+     "status": "offline",
+     "ms": 0
+    },
+    {
+     "stage": "integration",
+     "source": "cbioportal",
+     "query": "CDKN2A/LUAD",
+     "status": "offline",
+     "ms": 0
+    },
+    {
+     "stage": "integration",
+     "source": "ncbi",
+     "query": "LUAD TPM3-NTRK1 fusion multi-omics subtype outcome",
+     "status": "offline",
+     "ms": 0
+    }
+   ],
+   "counts": {
+    "live": 0,
+    "cache": 0,
+    "offline": 12,
+    "unreachable": 2
+   }
+  },
+  "tools": {
+   "n_tools": 105,
+   "n_domains": 33,
+   "n_cli": 62,
+   "n_detected": 0,
+   "n_fallback": 105,
+   "per_domain": {
+    "Acquisition": 4,
+    "QC": 6,
+    "Alignment": 3,
+    "Somatic SNV/indel": 6,
+    "Annotation": 3,
+    "Signatures": 2,
+    "CNV": 4,
+    "Structural variants": 3,
+    "Fusion": 3,
+    "Methylation": 6,
+    "Quantification": 4,
+    "Expression / DE": 3,
+    "Immune deconvolution": 2,
+    "Pathway": 2,
+    "Splicing": 2,
+    "Single cell": 8,
+    "Proteomics": 6,
+    "HLA typing": 2,
+    "Neoantigen": 4,
+    "Clonality": 2,
+    "Integration": 4,
+    "ML": 5,
+    "Knowledge": 9,
+    "Workflow": 2,
+    "Container": 1,
+    "Environment": 1,
+    "Observability": 2,
+    "Compute": 1,
+    "Reporting": 1,
+    "Privacy": 1,
+    "Structure": 1,
+    "Drug-gene": 1,
+    "Visualisation": 1
+   }
+  },
+  "stages": {
+   "population_k": {
+    "patient_class": 43,
+    "classes": 305
+   },
+   "ingest_qc": {
+    "stage": "ingest_qc",
+    "artifact_id": "a06e1d90828e",
+    "parent": "b7b99e64df",
+    "engine": "insilico",
+    "from": "raw",
+    "to": "deidentified",
+    "k": 43,
+    "dp_fields": 0,
+    "seconds": 0.032,
+    "tools_on_path": []
+   },
+   "alignment": {
+    "stage": "alignment",
+    "artifact_id": "7d3c5851008b",
+    "parent": "b7b99e64df",
+    "engine": "insilico",
+    "from": "deidentified",
+    "to": "deidentified",
+    "k": 43,
+    "dp_fields": 0,
+    "seconds": 0.0,
+    "tools_on_path": []
+   },
+   "variant": {
+    "stage": "variant",
+    "artifact_id": "fafc5093d0de",
+    "parent": "b7b99e64df",
+    "engine": "insilico",
+    "from": "deidentified",
+    "to": "deidentified",
+    "k": 43,
+    "dp_fields": 0,
+    "seconds": 0.003,
+    "tools_on_path": []
+   },
+   "annotation": {
+    "stage": "annotation",
+    "artifact_id": "09be70b7081f",
+    "parent": "b7b99e64df",
+    "engine": "insilico",
+    "from": "deidentified",
+    "to": "aggregate",
+    "k": 43,
+    "dp_fields": 0,
+    "seconds": 0.0,
+    "tools_on_path": []
+   },
+   "cnv": {
+    "stage": "cnv",
+    "artifact_id": "8dc4b098fe35",
+    "parent": "b7b99e64df",
+    "engine": "insilico",
+    "from": "deidentified",
+    "to": "aggregate",
+    "k": 43,
+    "dp_fields": 4,
+    "seconds": 0.002,
+    "tools_on_path": []
+   },
+   "fusion": {
+    "stage": "fusion",
+    "artifact_id": "c9176fc1d03a",
+    "parent": "b7b99e64df",
+    "engine": "insilico",
+    "from": "deidentified",
+    "to": "aggregate",
+    "k": 43,
+    "dp_fields": 1,
+    "seconds": 0.001,
+    "tools_on_path": []
+   },
+   "methylation": {
+    "stage": "methylation",
+    "artifact_id": "8ad345e2f87f",
+    "parent": "b7b99e64df",
+    "engine": "insilico",
+    "from": "deidentified",
+    "to": "aggregate",
+    "k": 43,
+    "dp_fields": 1,
+    "seconds": 0.0,
+    "tools_on_path": []
+   },
+   "rna": {
+    "stage": "rna",
+    "artifact_id": "0a3909d5892b",
+    "parent": "b7b99e64df",
+    "engine": "insilico",
+    "from": "deidentified",
+    "to": "aggregate",
+    "k": 43,
+    "dp_fields": 3,
+    "seconds": 0.001,
+    "tools_on_path": []
+   },
+   "singlecell": {
+    "stage": "singlecell",
+    "artifact_id": "2d62212d7e77",
+    "parent": "b7b99e64df",
+    "engine": "insilico",
+    "from": "deidentified",
+    "to": "aggregate",
+    "k": 43,
+    "dp_fields": 2,
+    "seconds": 0.0,
+    "tools_on_path": []
+   },
+   "proteomics": {
+    "stage": "proteomics",
+    "artifact_id": "68a00a4b75c4",
+    "parent": "b7b99e64df",
+    "engine": "insilico",
+    "from": "deidentified",
+    "to": "aggregate",
+    "k": 43,
+    "dp_fields": 1,
+    "seconds": 0.0,
+    "tools_on_path": []
+   },
+   "neoantigen": {
+    "stage": "neoantigen",
+    "artifact_id": "4eeb33707ac3",
+    "parent": "b7b99e64df",
+    "engine": "insilico",
+    "from": "deidentified",
+    "to": "aggregate",
+    "k": 43,
+    "dp_fields": 1,
+    "seconds": 0.002,
+    "tools_on_path": []
+   },
+   "integration": {
+    "stage": "integration",
+    "artifact_id": "8f6171630055",
+    "parent": "b7b99e64df",
+    "engine": "insilico",
+    "from": "aggregate",
+    "to": "model",
+    "k": 43,
+    "dp_fields": 3,
+    "seconds": 0.003,
+    "tools_on_path": []
+   },
+   "model": {
+    "stage": "model",
+    "artifact_id": "da7568e99770",
+    "seconds": 1.112
+   }
+  },
+  "inference": {
+   "phenotype": "MSI-high",
+   "phenotype_short": "MSI",
+   "probability": 0.45644586794524217,
+   "class_probs": [
+    0.0173,
+    0.3338,
+    0.0175,
+    0.4564,
+    0.0042,
+    0.1504,
+    0.0195,
+    0.0008
+   ],
+   "risk": 0.0942086859872766,
+   "response": 0.6170616736844724,
+   "attention": {
+    "DNA": 0.1138,
+    "CNV": 0.3096,
+    "STRUCTURAL": 0.1629,
+    "RNA": 0.0915,
+    "EPIGENETIC": 0.0747,
+    "IMMUNO": 0.2475
+   },
+   "attribution": [
+    [
+     "tmb",
+     0.47751453766892843
+    ],
+    [
+     "msi",
+     -0.4302429639161508
+    ],
+    [
+     "loh_fraction",
+     -0.37075525490228944
+    ],
+    [
+     "strong_binders",
+     -0.3136426567034507
+    ]
+   ],
+   "features": {
+    "tmb": 2.33333,
+    "msi": 0.17557,
+    "hrd": 0.21623,
+    "n_drivers": 5.0,
+    "purity": 0.55209,
+    "ploidy": 3.42524,
+    "loh_fraction": 0.44765,
+    "cnv_burden": 0.30297,
+    "n_fusions": 2.0,
+    "sv_per_mb": 1.01166,
+    "n_amp": 1.0,
+    "n_del": 2.0,
+    "immune_score": 0.58622,
+    "stromal_score": 0.17792,
+    "proliferation": 0.16652,
+    "rna_protein_r": 0.53691,
+    "global_methylation": 0.52213,
+    "mgmt_methylated": 0.0,
+    "cimp": 0.0,
+    "silenced_promoters": 0.0,
+    "malignant_fraction": 0.51508,
+    "cd8_fraction": 0.11228,
+    "n_neoepitopes": 25.0,
+    "strong_binders": 9.0
+   }
+  },
+  "metrics": {
+   "accuracy": 0.8541666666666666,
+   "macro_f1": 0.8488491974804002,
+   "risk_auroc": 0.9444158517756047,
+   "response_rmse": 0.22963558510372079,
+   "n_params": 27034,
+   "epochs_run": 21
+  },
+  "_ledger_cross": [
+   {
+    "hash": "32b5efbe0196b4deaab374032ac0163c6a5abd5b41cd4d0fda062c4fe6e9bff6",
+    "k": 43
+   },
+   {
+    "hash": "df8685ece586253400d580c9a73fe3ba4cfb5287af8ea220749af65d140cf2b4",
+    "k": 43
+   },
+   {
+    "hash": "0f45dcbca733a0ebd82a3122dabd63ab7ae7b88a6a604d9dc6ef2a5d4e71df2a",
+    "k": 43
+   },
+   {
+    "hash": "513a4b2b3ee6de4f767138d77f6fabc13c8e4236bd614cf89f41cff31b395fc0",
+    "k": 43
+   },
+   {
+    "hash": "55709b12627a2ef2a6617f1d08a62797bbff33d3f768d38fc55b0981bde1f51a",
+    "k": 43
+   },
+   {
+    "hash": "ade3490a3ec805552cb1e800fde9104cf84568ed0b4dac3f42d5e42259d66db4",
+    "k": 43
+   },
+   {
+    "hash": "3bfabf3442ac5e22f67c8098e879e75097dfeab452f3e4e9af07aa9fe8156e81",
+    "k": 43
+   },
+   {
+    "hash": "0da55d86b34f9caab0d63169b7097ebcf1aec2b1576669d03b0f83487602053a",
+    "k": 43
+   },
+   {
+    "hash": "916db222dfaed26f7622238fca1dd8ca536a09618761408f0c20483092ee877c",
+    "k": 43
+   },
+   {
+    "hash": "9691e9976554f8cf8208af355dd0533eeeb4db374ca5d6710fc74efff1cab136",
+    "k": 43
+   },
+   {
+    "hash": "f68a4c6441bb99792adcfc06e81cb4144a727de120c8a1298aaedf20b1b57ce9",
+    "k": 43
+   },
+   {
+    "hash": "906e4ef86e5c23a595a851bda04d387c61151341a3e02d56a593b35d4146bac0",
+    "k": 43
+   }
+  ],
+  "_k_min_cfg": 5
+ },
+ "model": {
+  "metrics": {
+   "accuracy": 0.8541666666666666,
+   "macro_f1": 0.8488491974804002,
+   "risk_auroc": 0.9444158517756047,
+   "response_rmse": 0.22963558510372079,
+   "confusion": [
+    [
+     11,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     9,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     5,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     19,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     5,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     13,
+     2,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     2,
+     10
+    ]
+   ],
+   "roc_risk": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.034482758620689655,
+     0.034482758620689655,
+     0.06896551724137931,
+     0.06896551724137931,
+     0.10344827586206896,
+     0.10344827586206896,
+     0.13793103448275862,
+     0.13793103448275862,
+     0.1724137931034483,
+     0.1724137931034483,
+     0.20689655172413793,
+     0.20689655172413793,
+     0.2413793103448276,
+     0.2413793103448276,
+     0.27586206896551724,
+     0.27586206896551724,
+     1.0
+    ],
+    [
+     0.0,
+     0.014925373134328358,
+     0.3283582089552239,
+     0.3283582089552239,
+     0.582089552238806,
+     0.582089552238806,
+     0.7611940298507462,
+     0.7611940298507462,
+     0.9104477611940298,
+     0.9104477611940298,
+     0.9253731343283582,
+     0.9253731343283582,
+     0.9402985074626866,
+     0.9402985074626866,
+     0.9552238805970149,
+     0.9552238805970149,
+     0.9850746268656716,
+     0.9850746268656716,
+     1.0,
+     1.0
+    ]
+   ],
+   "roc_class0": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.012048192771084338,
+     0.012048192771084338,
+     0.0963855421686747,
+     0.0963855421686747,
+     0.5421686746987951,
+     0.5421686746987951,
+     1.0
+    ],
+    [
+     0.0,
+     0.07692307692307693,
+     0.23076923076923078,
+     0.23076923076923078,
+     0.8461538461538461,
+     0.8461538461538461,
+     0.9230769230769231,
+     0.9230769230769231,
+     1.0,
+     1.0
+    ]
+   ],
+   "history": {
+    "train": [
+     2.5348201623096185,
+     1.8884353269885035,
+     1.4060052357642487,
+     1.0414353697252066,
+     0.804063086836414,
+     0.7024290856647644,
+     0.594788790798434,
+     0.5156450728867483,
+     0.4419273517244171,
+     0.4179734697083775,
+     0.34800861258817345,
+     0.3763421543980577,
+     0.2972868207326274,
+     0.2983554722404676,
+     0.30725781689850884,
+     0.248744088715622,
+     0.2592583272139302,
+     0.19509219888390225,
+     0.21271931303963293,
+     0.19679986140160072,
+     0.19548601025209392
+    ],
+    "val": [
+     2.0261366337900992,
+     1.4837591429077102,
+     1.0518193984242683,
+     0.8280646316339935,
+     0.7461448707736723,
+     0.6949374161273121,
+     0.7178396823448856,
+     0.6278848694407705,
+     0.6265164340102538,
+     0.6620724386849661,
+     0.6946943852450493,
+     0.6509510389845089,
+     0.593203805907265,
+     0.772931816382302,
+     0.723823267364628,
+     0.7505109316541412,
+     0.7116182263795252,
+     0.7909380369625432,
+     0.7247213567463165,
+     0.7900543716877038,
+     0.78684862673088
+    ],
+    "val_acc": [
+     0.421875,
+     0.6171875,
+     0.7265625,
+     0.8125,
+     0.796875,
+     0.796875,
+     0.8125,
+     0.796875,
+     0.8203125,
+     0.78125,
+     0.828125,
+     0.828125,
+     0.84375,
+     0.796875,
+     0.78125,
+     0.796875,
+     0.78125,
+     0.8125,
+     0.8125,
+     0.8203125,
+     0.8046875
+    ]
+   },
+   "epochs_run": 21,
+   "n_params": 27034,
+   "split": {
+    "train": 416,
+    "val": 128,
+    "test": 96
+   },
+   "cohort": 640
+  },
+  "inference": {
+   "phenotype": "MSI-high",
+   "phenotype_short": "MSI",
+   "probability": 0.45644586794524217,
+   "class_probs": [
+    0.0173,
+    0.3338,
+    0.0175,
+    0.4564,
+    0.0042,
+    0.1504,
+    0.0195,
+    0.0008
+   ],
+   "risk": 0.0942086859872766,
+   "response": 0.6170616736844724,
+   "attention": {
+    "DNA": 0.1138,
+    "CNV": 0.3096,
+    "STRUCTURAL": 0.1629,
+    "RNA": 0.0915,
+    "EPIGENETIC": 0.0747,
+    "IMMUNO": 0.2475
+   },
+   "attribution": [
+    [
+     "tmb",
+     0.47751453766892843
+    ],
+    [
+     "msi",
+     -0.4302429639161508
+    ],
+    [
+     "loh_fraction",
+     -0.37075525490228944
+    ],
+    [
+     "strong_binders",
+     -0.3136426567034507
+    ]
+   ],
+   "features": {
+    "tmb": 2.33333,
+    "msi": 0.17557,
+    "hrd": 0.21623,
+    "n_drivers": 5.0,
+    "purity": 0.55209,
+    "ploidy": 3.42524,
+    "loh_fraction": 0.44765,
+    "cnv_burden": 0.30297,
+    "n_fusions": 2.0,
+    "sv_per_mb": 1.01166,
+    "n_amp": 1.0,
+    "n_del": 2.0,
+    "immune_score": 0.58622,
+    "stromal_score": 0.17792,
+    "proliferation": 0.16652,
+    "rna_protein_r": 0.53691,
+    "global_methylation": 0.52213,
+    "mgmt_methylated": 0.0,
+    "cimp": 0.0,
+    "silenced_promoters": 0.0,
+    "malignant_fraction": 0.51508,
+    "cd8_fraction": 0.11228,
+    "n_neoepitopes": 25.0,
+    "strong_binders": 9.0
+   }
+  },
+  "grad_check": {
+   "pass": true,
+   "max_rel_err": 8.626380291133353e-07
+  },
+  "backend": "numpy (manual backprop, Adam)"
+ },
+ "artifacts": {
+  "ingest_qc": {
+   "quasi_identifiers": {
+    "age_band": "50-59",
+    "zip3": "941**",
+    "sex": "F",
+    "stage_group": "II"
+   },
+   "cancer_type": "LUAD",
+   "stage": "IIB",
+   "platform": "NovaSeq X Plus",
+   "reads_total": 1000000000,
+   "q30": 94.87,
+   "gc": 39.83,
+   "coverage_tumour": 81,
+   "tools": [
+    "fastp",
+    "FastQC",
+    "MultiQC"
+   ],
+   "patient_token": "PT-5A955BA37D1A",
+   "notes_redacted": "Pt [NAME] ([MRN], DOB [DOB]) seen at [STREET], [ZIP]. Contact [EMAIL] or [PHONE]. Sequencer host [IPV4]."
+  },
+  "alignment": {
+   "mapped_pct": 99.44,
+   "mean_depth": 71,
+   "pct_exome_30x": 94.5,
+   "duplicates_pct": 4.0,
+   "reference": "GRCh38",
+   "insert_size": 292
+  },
+  "variant": {
+   "n_calls": 70,
+   "n_snv": 68,
+   "n_indel": 2,
+   "tmb": 2.33333,
+   "tmb_class": "TMB-L",
+   "msi": 0.17557,
+   "msi_status": "MSS",
+   "hrd": 0.21623,
+   "n_drivers": 5,
+   "drivers": [
+    {
+     "gene": "ALK",
+     "aa": "S590T",
+     "vaf": 0.55,
+     "type": "SNV",
+     "driver": true,
+     "pathway": "RTK/RAS/MAPK"
+    },
+    {
+     "gene": "ROS1",
+     "aa": "S71I",
+     "vaf": 0.52,
+     "type": "SNV",
+     "driver": true,
+     "pathway": "RTK/RAS/MAPK"
+    },
+    {
+     "gene": "BRAF",
+     "aa": "V600E",
+     "vaf": 0.53,
+     "type": "SNV",
+     "driver": true,
+     "pathway": "RTK/RAS/MAPK"
+    },
+    {
+     "gene": "CDKN2A",
+     "aa": "E293Q",
+     "vaf": 0.4,
+     "type": "SNV",
+     "driver": true,
+     "pathway": "p53/cell cycle"
+    },
+    {
+     "gene": "KEAP1",
+     "aa": "R166W",
+     "vaf": 0.27,
+     "type": "SNV",
+     "driver": true,
+     "pathway": "other"
+    }
+   ],
+   "variants": [
+    {
+     "gene": "ALK",
+     "aa": "S590T",
+     "vaf": 0.55,
+     "type": "SNV",
+     "driver": true,
+     "pathway": "RTK/RAS/MAPK"
+    },
+    {
+     "gene": "ROS1",
+     "aa": "S71I",
+     "vaf": 0.52,
+     "type": "SNV",
+     "driver": true,
+     "pathway": "RTK/RAS/MAPK"
+    },
+    {
+     "gene": "BRAF",
+     "aa": "V600E",
+     "vaf": 0.53,
+     "type": "SNV",
+     "driver": true,
+     "pathway": "RTK/RAS/MAPK"
+    },
+    {
+     "gene": "CDKN2A",
+     "aa": "E293Q",
+     "vaf": 0.4,
+     "type": "SNV",
+     "driver": true,
+     "pathway": "p53/cell cycle"
+    },
+    {
+     "gene": "KEAP1",
+     "aa": "R166W",
+     "vaf": 0.27,
+     "type": "SNV",
+     "driver": true,
+     "pathway": "other"
+    },
+    {
+     "gene": "KRAS",
+     "aa": "I99H",
+     "vaf": 0.38005902773954336,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "RTK/RAS/MAPK"
+    },
+    {
+     "gene": "ZFHX4",
+     "aa": "D278S",
+     "vaf": 0.0969773415543996,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "CSMD3",
+     "aa": "F35P",
+     "vaf": 0.044800482857532124,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "MUC16",
+     "aa": "I899F",
+     "vaf": 0.2740573201752257,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "RNF43",
+     "aa": "N637M",
+     "vaf": 0.2239582757205982,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "MTOR",
+     "aa": "L119V",
+     "vaf": 0.3336498605953763,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "LRP1B",
+     "aa": "L873E",
+     "vaf": 0.21700090597044527,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "TP53",
+     "aa": "E899Y",
+     "vaf": 0.3395439718743489,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "p53/cell cycle"
+    },
+    {
+     "gene": "ZFHX4",
+     "aa": "Q525Y",
+     "vaf": 0.33624553161916887,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "ATM",
+     "aa": "K425G",
+     "vaf": 0.3366902016752973,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "ATM",
+     "aa": "L444K",
+     "vaf": 0.46836489486972277,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "TTN",
+     "aa": "H264I",
+     "vaf": 0.18643194874768018,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "TTN",
+     "aa": "F492H",
+     "vaf": 0.24337147708484208,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "ATM",
+     "aa": "Q833M",
+     "vaf": 0.09526044040973229,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "KMT2D",
+     "aa": "K366Y",
+     "vaf": 0.3915014229051026,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "SMARCA4",
+     "aa": "C461Q",
+     "vaf": 0.2658442417372078,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "RYR2",
+     "aa": "N369G",
+     "vaf": 0.22545859192508624,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "RNF43",
+     "aa": "H795P",
+     "vaf": 0.1706426234777131,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "KMT2D",
+     "aa": "Y718W",
+     "vaf": 0.1870914133174792,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "ATM",
+     "aa": "V520W",
+     "vaf": 0.13287840689253633,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "RBM10",
+     "aa": "A264V",
+     "vaf": 0.39883691656640036,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "PIK3CA",
+     "aa": "R537Q",
+     "vaf": 0.2510601242906073,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "TP53",
+     "aa": "N39I",
+     "vaf": 0.26899731761730666,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "p53/cell cycle"
+    },
+    {
+     "gene": "TP53",
+     "aa": "V780G",
+     "vaf": 0.15635793852374227,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "p53/cell cycle"
+    },
+    {
+     "gene": "KMT2D",
+     "aa": "C523H",
+     "vaf": 0.2049438287444464,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "RYR2",
+     "aa": "S674I",
+     "vaf": 0.12150982200946957,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "RYR2",
+     "aa": "K27Q",
+     "vaf": 0.3530273994203167,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "RNF43",
+     "aa": "H286D",
+     "vaf": 0.14073179052319232,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "NRAS",
+     "aa": "Y270F",
+     "vaf": 0.5479505614552638,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "RTK/RAS/MAPK"
+    },
+    {
+     "gene": "NF1",
+     "aa": "E690S",
+     "vaf": 0.04,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "RTK/RAS/MAPK"
+    },
+    {
+     "gene": "CSMD3",
+     "aa": "Q156F",
+     "vaf": 0.17327098010031516,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "RYR2",
+     "aa": "I700Y",
+     "vaf": 0.13269180545142276,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "PTPRD",
+     "aa": "S741I",
+     "vaf": 0.11867916424563467,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "STK11",
+     "aa": "T874A",
+     "vaf": 0.30871541197393465,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "MTOR",
+     "aa": "H97C",
+     "vaf": 0.16421010247912615,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "EGFR",
+     "aa": "E548G",
+     "vaf": 0.2163830277106494,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "RTK/RAS/MAPK"
+    },
+    {
+     "gene": "NRAS",
+     "aa": "M698F",
+     "vaf": 0.2041156920458463,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "RTK/RAS/MAPK"
+    },
+    {
+     "gene": "KRAS",
+     "aa": "A27S",
+     "vaf": 0.3230312731982024,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "RTK/RAS/MAPK"
+    },
+    {
+     "gene": "ZFHX4",
+     "aa": "V431P",
+     "vaf": 0.28403226097919865,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "MUC16",
+     "aa": "Y183Q",
+     "vaf": 0.10357687615964777,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "LRP1B",
+     "aa": "P570I",
+     "vaf": 0.14587069502523856,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "RBM10",
+     "aa": "I544Y",
+     "vaf": 0.38041653928135155,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "NF1",
+     "aa": "S386A",
+     "vaf": 0.360333332303537,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "RTK/RAS/MAPK"
+    },
+    {
+     "gene": "ATM",
+     "aa": "T123D",
+     "vaf": 0.46590465007595827,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "ZFHX4",
+     "aa": "D685I",
+     "vaf": 0.043710389595918046,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "KRAS",
+     "aa": "K433D",
+     "vaf": 0.06167098178706337,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "RTK/RAS/MAPK"
+    },
+    {
+     "gene": "SMARCA4",
+     "aa": "V380K",
+     "vaf": 0.04,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "CREBBP",
+     "aa": "C22V",
+     "vaf": 0.15833222211302003,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "PTPRD",
+     "aa": "N12G",
+     "vaf": 0.255961828990503,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "ATM",
+     "aa": "D445C",
+     "vaf": 0.06737793471095614,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "ZFHX4",
+     "aa": "Q540T",
+     "vaf": 0.31623062889688663,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "ZFHX4",
+     "aa": "S415M",
+     "vaf": 0.2294859444805156,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "PTPRD",
+     "aa": "M88T",
+     "vaf": 0.23586835564427444,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "EGFR",
+     "aa": "N892M",
+     "vaf": 0.04,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "RTK/RAS/MAPK"
+    },
+    {
+     "gene": "KMT2D",
+     "aa": "H339D",
+     "vaf": 0.21210128550346566,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "ZFHX4",
+     "aa": "P760M",
+     "vaf": 0.29936123753999827,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "CREBBP",
+     "aa": "A776Y",
+     "vaf": 0.3179230020140831,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "CREBBP",
+     "aa": "R507K",
+     "vaf": 0.056100012479856624,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "KMT2D",
+     "aa": "E202F",
+     "vaf": 0.35634860238077315,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "NF1",
+     "aa": "L655S",
+     "vaf": 0.33803982172100094,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "RTK/RAS/MAPK"
+    },
+    {
+     "gene": "PTPRD",
+     "aa": "A349C",
+     "vaf": 0.18098207829546273,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "RBM10",
+     "aa": "C647F",
+     "vaf": 0.25047571658519896,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "RYR2",
+     "aa": "D290W",
+     "vaf": 0.2464144284387509,
+     "type": "SNV",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "KMT2D",
+     "aa": "H168S",
+     "vaf": 0.04,
+     "type": "indel",
+     "driver": false,
+     "pathway": "other"
+    },
+    {
+     "gene": "MTOR",
+     "aa": "F841N",
+     "vaf": 0.1075057010739201,
+     "type": "indel",
+     "driver": false,
+     "pathway": "other"
+    }
+   ],
+   "signatures": {
+    "SBS4 (tobacco)": 0.4734,
+    "SBS1 (ageing)": 0.3009,
+    "SBS2/13 (APOBEC)": 0.135,
+    "SBS3 (HRD)": 0.0856,
+    "other": 0.0052
+   },
+   "callers": [
+    "Mutect2",
+    "Strelka2"
+   ]
+  },
+  "annotation": {
+   "n_annotated": 70,
+   "actionable": [
+    {
+     "gene": "BRAF",
+     "alteration": "V600E",
+     "therapy": "dabrafenib + trametinib",
+     "level": "Level 1 (NSCLC)",
+     "pathway": "RTK/RAS/MAPK",
+     "source": "local-table"
+    },
+    {
+     "gene": "CDKN2A",
+     "alteration": "E293Q",
+     "therapy": "CDK4/6 inhibitors (investigational)",
+     "level": "Level 4 (investigational)",
+     "pathway": "p53/cell cycle",
+     "source": "local-table"
+    },
+    {
+     "gene": "KEAP1",
+     "alteration": "R166W",
+     "therapy": "glutaminase / mTOR inhibitors (preclinical)",
+     "level": "Level 4 (investigational)",
+     "pathway": "other",
+     "source": "local-table"
+    }
+   ],
+   "n_actionable": 3,
+   "n_pathways": 3,
+   "consequences": {
+    "missense": 54,
+    "nonsense": 4,
+    "frameshift": 2,
+    "splice": 2
+   },
+   "databases": [
+    "VEP",
+    "ClinVar",
+    "OncoKB",
+    "CIViC",
+    "COSMIC"
+   ],
+   "_k": 43
+  },
+  "cnv": {
+   "purity": 0.55209,
+   "ploidy": 3.42524,
+   "wgd": true,
+   "loh_fraction": 0.44765,
+   "cnv_burden": 0.30297,
+   "amplifications": [
+    {
+     "gene": "ERBB2",
+     "cn": 7.0
+    }
+   ],
+   "deletions": [
+    {
+     "gene": "RB1",
+     "type": "homdel"
+    },
+    {
+     "gene": "NF1",
+     "type": "homdel"
+    }
+   ],
+   "n_amp": 1,
+   "n_del": 2,
+   "segments": [
+    [
+     1,
+     0.0,
+     48.49,
+     0.062
+    ],
+    [
+     1,
+     48.49,
+     95.23,
+     -0.013
+    ],
+    [
+     1,
+     95.23,
+     155.75,
+     0.108
+    ],
+    [
+     1,
+     155.75,
+     248.96,
+     0.173
+    ],
+    [
+     2,
+     0.0,
+     63.14,
+     -0.049
+    ],
+    [
+     2,
+     63.14,
+     80.03,
+     -0.097
+    ],
+    [
+     2,
+     80.03,
+     86.18,
+     0.062
+    ],
+    [
+     2,
+     86.18,
+     197.86,
+     0.044
+    ],
+    [
+     2,
+     197.86,
+     213.31,
+     -0.055
+    ],
+    [
+     2,
+     213.31,
+     242.19,
+     -0.108
+    ],
+    [
+     3,
+     0.0,
+     26.78,
+     0.138
+    ],
+    [
+     3,
+     26.78,
+     45.47,
+     0.105
+    ],
+    [
+     3,
+     45.47,
+     65.05,
+     0.182
+    ],
+    [
+     3,
+     65.05,
+     129.06,
+     0.042
+    ],
+    [
+     3,
+     129.06,
+     166.18,
+     0.159
+    ],
+    [
+     3,
+     166.18,
+     178.22,
+     0.111
+    ],
+    [
+     3,
+     178.22,
+     188.14,
+     0.056
+    ],
+    [
+     3,
+     188.14,
+     198.3,
+     0.274
+    ],
+    [
+     4,
+     0.0,
+     79.26,
+     -0.189
+    ],
+    [
+     4,
+     79.26,
+     96.12,
+     -0.28
+    ],
+    [
+     4,
+     96.12,
+     157.73,
+     0.019
+    ],
+    [
+     4,
+     157.73,
+     169.61,
+     -0.107
+    ],
+    [
+     4,
+     169.61,
+     190.21,
+     -0.18
+    ],
+    [
+     5,
+     0.0,
+     31.63,
+     0.066
+    ],
+    [
+     5,
+     31.63,
+     102.21,
+     -0.024
+    ],
+    [
+     5,
+     102.21,
+     109.72,
+     -0.043
+    ],
+    [
+     5,
+     109.72,
+     116.16,
+     0.059
+    ],
+    [
+     5,
+     116.16,
+     174.74,
+     0.097
+    ],
+    [
+     5,
+     174.74,
+     181.54,
+     0.124
+    ],
+    [
+     6,
+     0.0,
+     58.21,
+     -0.085
+    ],
+    [
+     6,
+     58.21,
+     136.03,
+     -0.001
+    ],
+    [
+     6,
+     136.03,
+     139.06,
+     -0.016
+    ],
+    [
+     6,
+     139.06,
+     170.81,
+     0.081
+    ],
+    [
+     7,
+     0.0,
+     81.57,
+     0.16
+    ],
+    [
+     7,
+     81.57,
+     114.18,
+     0.074
+    ],
+    [
+     7,
+     114.18,
+     148.44,
+     0.091
+    ],
+    [
+     7,
+     148.44,
+     159.35,
+     -0.117
+    ],
+    [
+     8,
+     0.0,
+     32.64,
+     0.036
+    ],
+    [
+     8,
+     32.64,
+     49.1,
+     -0.088
+    ],
+    [
+     8,
+     49.1,
+     121.22,
+     -0.044
+    ],
+    [
+     8,
+     121.22,
+     129.08,
+     -0.067
+    ],
+    [
+     8,
+     129.08,
+     145.14,
+     -0.029
+    ],
+    [
+     9,
+     0.0,
+     29.81,
+     -0.056
+    ],
+    [
+     9,
+     29.81,
+     31.0,
+     0.121
+    ],
+    [
+     9,
+     31.0,
+     44.71,
+     0.033
+    ],
+    [
+     9,
+     44.71,
+     68.81,
+     0.068
+    ],
+    [
+     9,
+     68.81,
+     79.99,
+     -0.17
+    ],
+    [
+     9,
+     79.99,
+     85.11,
+     0.08
+    ],
+    [
+     9,
+     85.11,
+     107.02,
+     0.02
+    ],
+    [
+     9,
+     107.02,
+     118.26,
+     0.117
+    ],
+    [
+     9,
+     118.26,
+     138.4,
+     0.002
+    ],
+    [
+     10,
+     0.0,
+     31.13,
+     -0.049
+    ],
+    [
+     10,
+     31.13,
+     55.47,
+     -0.216
+    ],
+    [
+     10,
+     55.47,
+     59.73,
+     -0.015
+    ],
+    [
+     10,
+     59.73,
+     67.62,
+     -0.135
+    ],
+    [
+     10,
+     67.62,
+     83.75,
+     -0.013
+    ],
+    [
+     10,
+     83.75,
+     84.42,
+     -0.182
+    ],
+    [
+     10,
+     84.42,
+     97.75,
+     -0.042
+    ],
+    [
+     10,
+     97.75,
+     133.8,
+     -0.092
+    ],
+    [
+     11,
+     0.0,
+     43.95,
+     -0.083
+    ],
+    [
+     11,
+     43.95,
+     95.75,
+     -0.301
+    ],
+    [
+     11,
+     95.75,
+     109.06,
+     -0.115
+    ],
+    [
+     11,
+     109.06,
+     135.09,
+     -0.197
+    ],
+    [
+     12,
+     0.0,
+     41.28,
+     0.023
+    ],
+    [
+     12,
+     41.28,
+     74.85,
+     -0.163
+    ],
+    [
+     12,
+     74.85,
+     84.09,
+     -0.056
+    ],
+    [
+     12,
+     84.09,
+     88.23,
+     0.043
+    ],
+    [
+     12,
+     88.23,
+     93.28,
+     0.035
+    ],
+    [
+     12,
+     93.28,
+     98.31,
+     0.113
+    ],
+    [
+     12,
+     98.31,
+     128.26,
+     0.094
+    ],
+    [
+     12,
+     128.26,
+     133.28,
+     0.078
+    ],
+    [
+     13,
+     0.0,
+     10.42,
+     -0.038
+    ],
+    [
+     13,
+     10.42,
+     86.43,
+     0.023
+    ],
+    [
+     13,
+     86.43,
+     87.96,
+     -0.055
+    ],
+    [
+     13,
+     87.96,
+     91.51,
+     -0.081
+    ],
+    [
+     13,
+     91.51,
+     108.85,
+     0.085
+    ],
+    [
+     13,
+     108.85,
+     114.36,
+     -0.32
+    ],
+    [
+     14,
+     0.0,
+     15.29,
+     -0.252
+    ],
+    [
+     14,
+     15.29,
+     63.02,
+     -0.138
+    ],
+    [
+     14,
+     63.02,
+     66.8,
+     -0.217
+    ],
+    [
+     14,
+     66.8,
+     107.04,
+     -0.147
+    ],
+    [
+     15,
+     0.0,
+     15.96,
+     -0.006
+    ],
+    [
+     15,
+     15.96,
+     29.76,
+     -0.067
+    ],
+    [
+     15,
+     29.76,
+     59.26,
+     0.019
+    ],
+    [
+     15,
+     59.26,
+     69.44,
+     -0.076
+    ],
+    [
+     15,
+     69.44,
+     101.99,
+     -0.067
+    ],
+    [
+     16,
+     0.0,
+     8.2,
+     0.115
+    ],
+    [
+     16,
+     8.2,
+     45.04,
+     -0.148
+    ],
+    [
+     16,
+     45.04,
+     62.22,
+     -0.089
+    ],
+    [
+     16,
+     62.22,
+     81.01,
+     0.186
+    ],
+    [
+     16,
+     81.01,
+     90.34,
+     0.087
+    ],
+    [
+     17,
+     0.0,
+     9.34,
+     -0.007
+    ],
+    [
+     17,
+     9.34,
+     48.92,
+     0.02
+    ],
+    [
+     17,
+     48.92,
+     50.68,
+     -0.188
+    ],
+    [
+     17,
+     50.68,
+     60.51,
+     -0.052
+    ],
+    [
+     17,
+     60.51,
+     83.26,
+     -0.041
+    ],
+    [
+     18,
+     0.0,
+     22.6,
+     0.066
+    ],
+    [
+     18,
+     22.6,
+     28.99,
+     0.106
+    ],
+    [
+     18,
+     28.99,
+     29.26,
+     0.008
+    ],
+    [
+     18,
+     29.26,
+     64.26,
+     -0.245
+    ],
+    [
+     18,
+     64.26,
+     69.8,
+     -0.191
+    ],
+    [
+     18,
+     69.8,
+     74.8,
+     -0.025
+    ],
+    [
+     18,
+     74.8,
+     80.37,
+     -0.231
+    ],
+    [
+     19,
+     0.0,
+     16.09,
+     -0.029
+    ],
+    [
+     19,
+     16.09,
+     21.52,
+     -0.042
+    ],
+    [
+     19,
+     21.52,
+     22.09,
+     0.049
+    ],
+    [
+     19,
+     22.09,
+     58.62,
+     -0.26
+    ],
+    [
+     20,
+     0.0,
+     5.96,
+     0.116
+    ],
+    [
+     20,
+     5.96,
+     38.83,
+     0.229
+    ],
+    [
+     20,
+     38.83,
+     44.36,
+     -0.006
+    ],
+    [
+     20,
+     44.36,
+     51.63,
+     0.186
+    ],
+    [
+     20,
+     51.63,
+     51.9,
+     0.131
+    ],
+    [
+     20,
+     51.9,
+     64.44,
+     0.03
+    ],
+    [
+     21,
+     0.0,
+     23.59,
+     0.119
+    ],
+    [
+     21,
+     23.59,
+     23.63,
+     -0.04
+    ],
+    [
+     21,
+     23.63,
+     24.19,
+     0.132
+    ],
+    [
+     21,
+     24.19,
+     32.13,
+     0.015
+    ],
+    [
+     21,
+     32.13,
+     37.67,
+     0.072
+    ],
+    [
+     21,
+     37.67,
+     46.71,
+     0.044
+    ],
+    [
+     22,
+     0.0,
+     5.14,
+     -0.087
+    ],
+    [
+     22,
+     5.14,
+     11.6,
+     -0.01
+    ],
+    [
+     22,
+     11.6,
+     15.06,
+     -0.021
+    ],
+    [
+     22,
+     15.06,
+     24.2,
+     -0.062
+    ],
+    [
+     22,
+     24.2,
+     29.99,
+     -0.29
+    ],
+    [
+     22,
+     29.99,
+     37.92,
+     -0.159
+    ],
+    [
+     22,
+     37.92,
+     41.35,
+     -0.004
+    ],
+    [
+     22,
+     41.35,
+     50.82,
+     -0.154
+    ],
+    [
+     17,
+     38.5,
+     40.9,
+     1.051
+    ],
+    [
+     13,
+     47.5,
+     49.1,
+     -1.4
+    ],
+    [
+     17,
+     30.3,
+     31.9,
+     -1.4
+    ]
+   ],
+   "tools": [
+    "CNVkit",
+    "FACETS",
+    "ASCAT",
+    "PureCN"
+   ],
+   "_k": 43,
+   "_dp": {
+    "mechanism": "laplace",
+    "epsilon_per_field": 1.2,
+    "fields": [
+     "cnv_burden",
+     "loh_fraction",
+     "ploidy",
+     "purity"
+    ],
+    "n": 4
+   }
+  },
+  "fusion": {
+   "n_sv": 31,
+   "sv_per_mb": 1.01166,
+   "n_fusions": 2,
+   "n_druggable": 2,
+   "fusions": [
+    {
+     "name": "CCDC6-RET",
+     "five": "CCDC6",
+     "three": "RET",
+     "kinase": true,
+     "druggable": true,
+     "therapy": "selpercatinib / pralsetinib",
+     "level": "Level 1",
+     "support_reads": 54,
+     "callers": [
+      "STAR-Fusion",
+      "Arriba"
+     ]
+    },
+    {
+     "name": "TPM3-NTRK1",
+     "five": "TPM3",
+     "three": "NTRK1",
+     "kinase": true,
+     "druggable": true,
+     "therapy": "larotrectinib / entrectinib",
+     "level": "Level 1",
+     "support_reads": 57,
+     "callers": [
+      "STAR-Fusion",
+      "Arriba"
+     ]
+    }
+   ],
+   "sv_types": {
+    "DEL": 10,
+    "DUP": 6,
+    "INV": 6,
+    "BND": 9
+   },
+   "_k": 43,
+   "_dp": {
+    "mechanism": "laplace",
+    "epsilon_per_field": 1.2,
+    "fields": [
+     "sv_per_mb"
+    ],
+    "n": 1
+   }
+  },
+  "methylation": {
+   "global_methylation": 0.52213,
+   "promoters": {
+    "MGMT": 0.4242,
+    "CDKN2A": 0.4027,
+    "MLH1": 0.4249,
+    "BRCA1": 0.0776,
+    "RASSF1": 0.5532,
+    "GATA6": 0.4202,
+    "HNF1A": 0.0416,
+    "CDH1": 0.182,
+    "ESR1": 0.014
+   },
+   "silenced": [],
+   "silenced_promoters": 0,
+   "cimp": 0,
+   "mgmt_methylated": 0,
+   "silence_threshold": 0.7,
+   "array": "Illumina EPIC",
+   "tools": [
+    "SeSAMe",
+    "minfi"
+   ],
+   "_k": 43,
+   "_dp": {
+    "mechanism": "laplace",
+    "epsilon_per_field": 1.2,
+    "fields": [
+     "global_methylation"
+    ],
+    "n": 1
+   }
+  },
+  "rna": {
+   "n_de": 74,
+   "subtype": "ERBB2-amplified",
+   "immune_score": 0.58622,
+   "stromal_score": 0.17792,
+   "proliferation": 0.16652,
+   "de_top": [
+    {
+     "gene": "ALK",
+     "log2fc": 6.379,
+     "padj_log10": 4.495
+    },
+    {
+     "gene": "ROS1",
+     "log2fc": 2.637,
+     "padj_log10": 2.512
+    },
+    {
+     "gene": "BRAF",
+     "log2fc": 2.262,
+     "padj_log10": 3.112
+    },
+    {
+     "gene": "CDKN2A",
+     "log2fc": 1.59,
+     "padj_log10": 3.975
+    },
+    {
+     "gene": "KEAP1",
+     "log2fc": -2.274,
+     "padj_log10": 2.6
+    },
+    {
+     "gene": "ERBB2",
+     "log2fc": 0.115,
+     "padj_log10": 1.846
+    },
+    {
+     "gene": "MLH1",
+     "log2fc": -2.87,
+     "padj_log10": 4.252
+    },
+    {
+     "gene": "KMT2D",
+     "log2fc": 5.067,
+     "padj_log10": 1.647
+    },
+    {
+     "gene": "CREBBP",
+     "log2fc": -2.862,
+     "padj_log10": 4.107
+    },
+    {
+     "gene": "GENE0",
+     "log2fc": -3.272,
+     "padj_log10": 1.693
+    },
+    {
+     "gene": "GENE1",
+     "log2fc": 0.97,
+     "padj_log10": 1.963
+    },
+    {
+     "gene": "GENE2",
+     "log2fc": 0.355,
+     "padj_log10": 3.584
+    },
+    {
+     "gene": "GENE3",
+     "log2fc": 1.703,
+     "padj_log10": 3.161
+    },
+    {
+     "gene": "GENE4",
+     "log2fc": 2.211,
+     "padj_log10": 3.155
+    },
+    {
+     "gene": "GENE5",
+     "log2fc": 1.101,
+     "padj_log10": 4.62
+    },
+    {
+     "gene": "GENE6",
+     "log2fc": -2.849,
+     "padj_log10": 3.532
+    },
+    {
+     "gene": "GENE7",
+     "log2fc": 1.061,
+     "padj_log10": 5.472
+    },
+    {
+     "gene": "GENE8",
+     "log2fc": 2.506,
+     "padj_log10": 2.479
+    },
+    {
+     "gene": "GENE9",
+     "log2fc": 0.388,
+     "padj_log10": 5.423
+    },
+    {
+     "gene": "GENE10",
+     "log2fc": 4.774,
+     "padj_log10": 1.614
+    },
+    {
+     "gene": "GENE11",
+     "log2fc": 1.196,
+     "padj_log10": 3.637
+    },
+    {
+     "gene": "GENE12",
+     "log2fc": -2.112,
+     "padj_log10": 4.666
+    },
+    {
+     "gene": "GENE13",
+     "log2fc": 2.489,
+     "padj_log10": 2.074
+    },
+    {
+     "gene": "GENE14",
+     "log2fc": 0.91,
+     "padj_log10": 1.802
+    },
+    {
+     "gene": "GENE15",
+     "log2fc": -2.518,
+     "padj_log10": 5.447
+    },
+    {
+     "gene": "GENE16",
+     "log2fc": 1.273,
+     "padj_log10": 4.924
+    },
+    {
+     "gene": "GENE17",
+     "log2fc": 2.617,
+     "padj_log10": 4.274
+    },
+    {
+     "gene": "GENE18",
+     "log2fc": -2.577,
+     "padj_log10": 4.651
+    },
+    {
+     "gene": "GENE19",
+     "log2fc": 1.085,
+     "padj_log10": 3.85
+    },
+    {
+     "gene": "GENE20",
+     "log2fc": -1.698,
+     "padj_log10": 2.885
+    },
+    {
+     "gene": "GENE21",
+     "log2fc": 0.416,
+     "padj_log10": 4.585
+    },
+    {
+     "gene": "GENE22",
+     "log2fc": 1.371,
+     "padj_log10": 4.597
+    },
+    {
+     "gene": "GENE23",
+     "log2fc": 1.235,
+     "padj_log10": 1.867
+    },
+    {
+     "gene": "GENE24",
+     "log2fc": 9.085,
+     "padj_log10": 3.931
+    },
+    {
+     "gene": "GENE25",
+     "log2fc": 3.686,
+     "padj_log10": 1.553
+    },
+    {
+     "gene": "GENE26",
+     "log2fc": 7.445,
+     "padj_log10": 6.351
+    },
+    {
+     "gene": "GENE27",
+     "log2fc": 3.764,
+     "padj_log10": 4.885
+    },
+    {
+     "gene": "GENE28",
+     "log2fc": 8.964,
+     "padj_log10": 1.41
+    },
+    {
+     "gene": "GENE29",
+     "log2fc": 5.232,
+     "padj_log10": 2.555
+    },
+    {
+     "gene": "GENE30",
+     "log2fc": 2.117,
+     "padj_log10": 3.632
+    }
+   ],
+   "tools": [
+    "STAR",
+    "Salmon",
+    "DESeq2",
+    "ESTIMATE",
+    "ssGSEA"
+   ],
+   "_k": 43,
+   "_dp": {
+    "mechanism": "laplace",
+    "epsilon_per_field": 1.2,
+    "fields": [
+     "immune_score",
+     "proliferation",
+     "stromal_score"
+    ],
+    "n": 3
+   }
+  },
+  "singlecell": {
+   "n_cells": 4510,
+   "n_clusters": 12,
+   "cell_types": {
+    "Malignant epithelial": 0.52621,
+    "CD8+ T": 0.1124,
+    "CD4+ T": 0.06822,
+    "Fibroblast": 0.05467,
+    "Macrophage M2": 0.04887,
+    "Macrophage M1": 0.0577,
+    "NK": 0.02218,
+    "Endothelial": 0.02843,
+    "Regulatory T": 0.02174,
+    "Dendritic": 0.0184,
+    "B plasma": 0.03709,
+    "Mast": 0.00409
+   },
+   "malignant_fraction": 0.51508,
+   "cd8_fraction": 0.11228,
+   "t_cell_fraction": 0.20236,
+   "tools": [
+    "Cell Ranger",
+    "Scanpy",
+    "Harmony",
+    "inferCNV"
+   ],
+   "_k": 43,
+   "_dp": {
+    "mechanism": "laplace",
+    "epsilon_per_field": 1.2,
+    "fields": [
+     "cd8_fraction",
+     "malignant_fraction"
+    ],
+    "n": 2
+   }
+  },
+  "proteomics": {
+   "n_proteins": 8224,
+   "n_phosphosites": 12781,
+   "rna_protein_r": 0.53691,
+   "druggable_targets": [
+    "ERBB2",
+    "EGFR",
+    "ALK",
+    "BRAF",
+    "FGFR3"
+   ],
+   "tools": [
+    "MaxQuant",
+    "DIA-NN",
+    "MSstats",
+    "OpenMS"
+   ],
+   "_k": 43,
+   "_dp": {
+    "mechanism": "laplace",
+    "epsilon_per_field": 1.2,
+    "fields": [
+     "rna_protein_r"
+    ],
+    "n": 1
+   }
+  },
+  "neoantigen": {
+   "hla_alleles": [
+    "HLA-A*24:02",
+    "HLA-B*08:01",
+    "HLA-B*44:02",
+    "HLA-C*07:01",
+    "HLA-C*05:01",
+    "HLA-C*03:04"
+   ],
+   "neoepitopes": [
+    {
+     "gene": "TTN",
+     "mutation": "H264I",
+     "peptide": "TSEKVGEII",
+     "allele": "HLA-C*05:01",
+     "affinity_nm": 5.5,
+     "foreignness": 0.814,
+     "vaf": 0.18643194874768018,
+     "strong": true,
+     "score": 0.4553
+    },
+    {
+     "gene": "MUC16",
+     "mutation": "I899F",
+     "peptide": "KAEHGDIGF",
+     "allele": "HLA-A*24:02",
+     "affinity_nm": 20.5,
+     "foreignness": 0.711,
+     "vaf": 0.2740573201752257,
+     "strong": true,
+     "score": 0.3699
+    },
+    {
+     "gene": "CREBBP",
+     "mutation": "C22V",
+     "peptide": "PYHHSVVRF",
+     "allele": "HLA-A*24:02",
+     "affinity_nm": 34.1,
+     "foreignness": 0.896,
+     "vaf": 0.15833222211302003,
+     "strong": true,
+     "score": 0.3638
+    },
+    {
+     "gene": "KRAS",
+     "mutation": "I99H",
+     "peptide": "QHLHEVQVP",
+     "allele": "HLA-C*03:04",
+     "affinity_nm": 42.8,
+     "foreignness": 0.593,
+     "vaf": 0.38005902773954336,
+     "strong": true,
+     "score": 0.309
+    },
+    {
+     "gene": "RBM10",
+     "mutation": "I544Y",
+     "peptide": "RYPMYLDCI",
+     "allele": "HLA-C*03:04",
+     "affinity_nm": 60.3,
+     "foreignness": 0.63,
+     "vaf": 0.38041653928135155,
+     "strong": false,
+     "score": 0.3078
+    },
+    {
+     "gene": "KMT2D",
+     "mutation": "E202F",
+     "peptide": "NRRDIHLYF",
+     "allele": "HLA-C*03:04",
+     "affinity_nm": 29.9,
+     "foreignness": 0.558,
+     "vaf": 0.35634860238077315,
+     "strong": true,
+     "score": 0.3016
+    },
+    {
+     "gene": "RNF43",
+     "mutation": "H286D",
+     "peptide": "IDMESKPKA",
+     "allele": "HLA-C*07:01",
+     "affinity_nm": 26.1,
+     "foreignness": 0.71,
+     "vaf": 0.14073179052319232,
+     "strong": true,
+     "score": 0.2938
+    },
+    {
+     "gene": "ZFHX4",
+     "mutation": "S415M",
+     "peptide": "CTWPGLMSN",
+     "allele": "HLA-B*08:01",
+     "affinity_nm": 46.3,
+     "foreignness": 0.661,
+     "vaf": 0.2294859444805156,
+     "strong": true,
+     "score": 0.2814
+    },
+    {
+     "gene": "CSMD3",
+     "mutation": "F35P",
+     "peptide": "PPEKPYQVK",
+     "allele": "HLA-A*24:02",
+     "affinity_nm": 71.7,
+     "foreignness": 0.926,
+     "vaf": 0.044800482857532124,
+     "strong": false,
+     "score": 0.2705
+    },
+    {
+     "gene": "MTOR",
+     "mutation": "H97C",
+     "peptide": "NKQCHQYCH",
+     "allele": "HLA-C*07:01",
+     "affinity_nm": 157.3,
+     "foreignness": 0.687,
+     "vaf": 0.16421010247912615,
+     "strong": false,
+     "score": 0.2057
+    },
+    {
+     "gene": "ATM",
+     "mutation": "Q833M",
+     "peptide": "TRKLLPDMQ",
+     "allele": "HLA-C*05:01",
+     "affinity_nm": 144.2,
+     "foreignness": 0.749,
+     "vaf": 0.09526044040973229,
+     "strong": false,
+     "score": 0.2052
+    },
+    {
+     "gene": "ROS1",
+     "mutation": "S71I",
+     "peptide": "WTDAIQIFQ",
+     "allele": "HLA-B*08:01",
+     "affinity_nm": 833.9,
+     "foreignness": 0.744,
+     "vaf": 0.52,
+     "strong": false,
+     "score": 0.2047
+    },
+    {
+     "gene": "ATM",
+     "mutation": "K425G",
+     "peptide": "GYNWKMRYS",
+     "allele": "HLA-A*24:02",
+     "affinity_nm": 204.9,
+     "foreignness": 0.567,
+     "vaf": 0.3366902016752973,
+     "strong": false,
+     "score": 0.2003
+    },
+    {
+     "gene": "RYR2",
+     "mutation": "N369G",
+     "peptide": "IRSIGCAHT",
+     "allele": "HLA-A*24:02",
+     "affinity_nm": 705.1,
+     "foreignness": 0.882,
+     "vaf": 0.22545859192508624,
+     "strong": false,
+     "score": 0.1842
+    },
+    {
+     "gene": "NF1",
+     "mutation": "E690S",
+     "peptide": "TCSGGHPKT",
+     "allele": "HLA-C*05:01",
+     "affinity_nm": 68.8,
+     "foreignness": 0.618,
+     "vaf": 0.04,
+     "strong": false,
+     "score": 0.1804
+    },
+    {
+     "gene": "PIK3CA",
+     "mutation": "R537Q",
+     "peptide": "NKVMCQQRT",
+     "allele": "HLA-C*07:01",
+     "affinity_nm": 39.3,
+     "foreignness": 0.388,
+     "vaf": 0.2510601242906073,
+     "strong": true,
+     "score": 0.1753
+    },
+    {
+     "gene": "RYR2",
+     "mutation": "S674I",
+     "peptide": "DQTICVIMI",
+     "allele": "HLA-B*08:01",
+     "affinity_nm": 13.4,
+     "foreignness": 0.338,
+     "vaf": 0.12150982200946957,
+     "strong": true,
+     "score": 0.1509
+    },
+    {
+     "gene": "TP53",
+     "mutation": "E899Y",
+     "peptide": "LGCQNWCYR",
+     "allele": "HLA-C*07:01",
+     "affinity_nm": 628.5,
+     "foreignness": 0.576,
+     "vaf": 0.3395439718743489,
+     "strong": false,
+     "score": 0.1453
+    },
+    {
+     "gene": "KMT2D",
+     "mutation": "K366Y",
+     "peptide": "MNVIGWNCY",
+     "allele": "HLA-B*44:02",
+     "affinity_nm": 1131.4,
+     "foreignness": 0.665,
+     "vaf": 0.3915014229051026,
+     "strong": false,
+     "score": 0.1403
+    },
+    {
+     "gene": "PTPRD",
+     "mutation": "N12G",
+     "peptide": "AGSYCGLTK",
+     "allele": "HLA-C*05:01",
+     "affinity_nm": 161.9,
+     "foreignness": 0.405,
+     "vaf": 0.255961828990503,
+     "strong": false,
+     "score": 0.1371
+    },
+    {
+     "gene": "SMARCA4",
+     "mutation": "C461Q",
+     "peptide": "TQEIHSGYT",
+     "allele": "HLA-C*07:01",
+     "affinity_nm": 73.7,
+     "foreignness": 0.318,
+     "vaf": 0.2658442417372078,
+     "strong": false,
+     "score": 0.1298
+    },
+    {
+     "gene": "RYR2",
+     "mutation": "K27Q",
+     "peptide": "PSIKWQKIT",
+     "allele": "HLA-B*08:01",
+     "affinity_nm": 323.7,
+     "foreignness": 0.311,
+     "vaf": 0.3530273994203167,
+     "strong": false,
+     "score": 0.0988
+    },
+    {
+     "gene": "ATM",
+     "mutation": "V520W",
+     "peptide": "NTKRWGAMP",
+     "allele": "HLA-B*08:01",
+     "affinity_nm": 449.7,
+     "foreignness": 0.442,
+     "vaf": 0.13287840689253633,
+     "strong": false,
+     "score": 0.0942
+    },
+    {
+     "gene": "KEAP1",
+     "mutation": "R166W",
+     "peptide": "HDWKHKRIP",
+     "allele": "HLA-B*08:01",
+     "affinity_nm": 55.7,
+     "foreignness": 0.203,
+     "vaf": 0.27,
+     "strong": false,
+     "score": 0.0881
+    },
+    {
+     "gene": "RNF43",
+     "mutation": "H795P",
+     "peptide": "QWPCHVRDH",
+     "allele": "HLA-C*03:04",
+     "affinity_nm": 155.3,
+     "foreignness": 0.241,
+     "vaf": 0.1706426234777131,
+     "strong": false,
+     "score": 0.0731
+    }
+   ],
+   "n_neoepitopes": 25,
+   "strong_binders": 9,
+   "n_vaccine_candidates": 12,
+   "vaccine_candidates": [
+    {
+     "gene": "TTN",
+     "mutation": "H264I",
+     "peptide": "TSEKVGEII",
+     "allele": "HLA-C*05:01",
+     "affinity_nm": 5.5,
+     "foreignness": 0.814,
+     "vaf": 0.18643194874768018,
+     "strong": true,
+     "score": 0.4553
+    },
+    {
+     "gene": "MUC16",
+     "mutation": "I899F",
+     "peptide": "KAEHGDIGF",
+     "allele": "HLA-A*24:02",
+     "affinity_nm": 20.5,
+     "foreignness": 0.711,
+     "vaf": 0.2740573201752257,
+     "strong": true,
+     "score": 0.3699
+    },
+    {
+     "gene": "CREBBP",
+     "mutation": "C22V",
+     "peptide": "PYHHSVVRF",
+     "allele": "HLA-A*24:02",
+     "affinity_nm": 34.1,
+     "foreignness": 0.896,
+     "vaf": 0.15833222211302003,
+     "strong": true,
+     "score": 0.3638
+    },
+    {
+     "gene": "KRAS",
+     "mutation": "I99H",
+     "peptide": "QHLHEVQVP",
+     "allele": "HLA-C*03:04",
+     "affinity_nm": 42.8,
+     "foreignness": 0.593,
+     "vaf": 0.38005902773954336,
+     "strong": true,
+     "score": 0.309
+    },
+    {
+     "gene": "RBM10",
+     "mutation": "I544Y",
+     "peptide": "RYPMYLDCI",
+     "allele": "HLA-C*03:04",
+     "affinity_nm": 60.3,
+     "foreignness": 0.63,
+     "vaf": 0.38041653928135155,
+     "strong": false,
+     "score": 0.3078
+    },
+    {
+     "gene": "KMT2D",
+     "mutation": "E202F",
+     "peptide": "NRRDIHLYF",
+     "allele": "HLA-C*03:04",
+     "affinity_nm": 29.9,
+     "foreignness": 0.558,
+     "vaf": 0.35634860238077315,
+     "strong": true,
+     "score": 0.3016
+    },
+    {
+     "gene": "RNF43",
+     "mutation": "H286D",
+     "peptide": "IDMESKPKA",
+     "allele": "HLA-C*07:01",
+     "affinity_nm": 26.1,
+     "foreignness": 0.71,
+     "vaf": 0.14073179052319232,
+     "strong": true,
+     "score": 0.2938
+    },
+    {
+     "gene": "ZFHX4",
+     "mutation": "S415M",
+     "peptide": "CTWPGLMSN",
+     "allele": "HLA-B*08:01",
+     "affinity_nm": 46.3,
+     "foreignness": 0.661,
+     "vaf": 0.2294859444805156,
+     "strong": true,
+     "score": 0.2814
+    },
+    {
+     "gene": "CSMD3",
+     "mutation": "F35P",
+     "peptide": "PPEKPYQVK",
+     "allele": "HLA-A*24:02",
+     "affinity_nm": 71.7,
+     "foreignness": 0.926,
+     "vaf": 0.044800482857532124,
+     "strong": false,
+     "score": 0.2705
+    },
+    {
+     "gene": "MTOR",
+     "mutation": "H97C",
+     "peptide": "NKQCHQYCH",
+     "allele": "HLA-C*07:01",
+     "affinity_nm": 157.3,
+     "foreignness": 0.687,
+     "vaf": 0.16421010247912615,
+     "strong": false,
+     "score": 0.2057
+    },
+    {
+     "gene": "ATM",
+     "mutation": "Q833M",
+     "peptide": "TRKLLPDMQ",
+     "allele": "HLA-C*05:01",
+     "affinity_nm": 144.2,
+     "foreignness": 0.749,
+     "vaf": 0.09526044040973229,
+     "strong": false,
+     "score": 0.2052
+    },
+    {
+     "gene": "ROS1",
+     "mutation": "S71I",
+     "peptide": "WTDAIQIFQ",
+     "allele": "HLA-B*08:01",
+     "affinity_nm": 833.9,
+     "foreignness": 0.744,
+     "vaf": 0.52,
+     "strong": false,
+     "score": 0.2047
+    }
+   ],
+   "mean_foreignness": 0.56485,
+   "engine_note": "binding affinity from anchor-position proxy (in-silico), not NetMHCpan",
+   "_k": 43,
+   "_dp": {
+    "mechanism": "laplace",
+    "epsilon_per_field": 1.2,
+    "fields": [
+     "mean_foreignness"
+    ],
+    "n": 1
+   }
+  },
+  "integration": {
+   "consensus_subtype": "TPM3-NTRK1 fusion",
+   "consensus_confidence": 0.34723,
+   "candidates": {
+    "ALK-S590T": 0.0141,
+    "ROS1-S71I": 0.0139,
+    "BRAF-V600E": 0.2255,
+    "CDKN2A-E293Q": 0.0131,
+    "KEAP1-R166W": 0.0123,
+    "CCDC6-RET fusion": 0.3311,
+    "TPM3-NTRK1 fusion": 0.3516,
+    "ERBB2-amplified": 0.0383
+   },
+   "top_driver": "BRAF",
+   "driver_ranking": [
+    {
+     "gene": "BRAF",
+     "score": 1.0335,
+     "pathway": "RTK/RAS/MAPK"
+    },
+    {
+     "gene": "CDKN2A",
+     "score": 0.78,
+     "pathway": "p53/cell cycle"
+    },
+    {
+     "gene": "ALK",
+     "score": 0.715,
+     "pathway": "RTK/RAS/MAPK"
+    },
+    {
+     "gene": "ROS1",
+     "score": 0.676,
+     "pathway": "RTK/RAS/MAPK"
+    },
+    {
+     "gene": "KEAP1",
+     "score": 0.405,
+     "pathway": "other"
+    }
+   ],
+   "therapy_options": [
+    {
+     "target": "CCDC6-RET",
+     "therapy": "selpercatinib / pralsetinib",
+     "level": "Level 1"
+    },
+    {
+     "target": "TPM3-NTRK1",
+     "therapy": "larotrectinib / entrectinib",
+     "level": "Level 1"
+    },
+    {
+     "target": "BRAF V600E",
+     "therapy": "dabrafenib + trametinib",
+     "level": "Level 1 (NSCLC)"
+    },
+    {
+     "target": "ERBB2 amplification",
+     "therapy": "HER2-directed therapy (e.g. trastuzumab deruxtecan)",
+     "level": "Level 3 (amplification)"
+    },
+    {
+     "target": "CDKN2A E293Q",
+     "therapy": "CDK4/6 inhibitors (investigational)",
+     "level": "Level 4 (investigational)"
+    }
+   ],
+   "n_therapy": 5,
+   "risk_index": 0.16657,
+   "risk_group": "low",
+   "survival_5y": 0.68074,
+   "immune_phenotype": "inflamed",
+   "factors": {
+    "scores": [
+     0.954,
+     -0.443,
+     0.868,
+     0.33,
+     -0.823
+    ],
+    "variance_explained": [
+     0.0819,
+     0.0726,
+     0.0672,
+     0.0617,
+     0.0571
+    ],
+    "view_loadings": {
+     "DNA": [
+      0.2217,
+      0.3956,
+      0.1962,
+      0.1045,
+      0.1627
+     ],
+     "CNV": [
+      0.1738,
+      0.0795,
+      0.3156,
+      0.1164,
+      0.0218
+     ],
+     "STRUCTURAL": [
+      0.0018,
+      0.0693,
+      0.0224,
+      0.2241,
+      0.3812
+     ],
+     "RNA": [
+      0.2936,
+      0.0456,
+      0.0171,
+      0.1429,
+      0.3139
+     ],
+     "EPIGENETIC": [
+      0.0065,
+      0.1127,
+      0.431,
+      0.3049,
+      0.0381
+     ],
+     "IMMUNO": [
+      0.3027,
+      0.2974,
+      0.0176,
+      0.1073,
+      0.0823
+     ]
+    }
+   },
+   "method": "SVD (MOFA-style latent factors on standardised cohort matrix)",
+   "_k": 43,
+   "_dp": {
+    "mechanism": "laplace",
+    "epsilon_per_field": 1.2,
+    "fields": [
+     "consensus_confidence",
+     "risk_index",
+     "survival_5y"
+    ],
+    "n": 3
+   }
+  }
+ }
+}
